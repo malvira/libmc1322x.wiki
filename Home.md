@@ -1,0 +1,1 @@
+Welcome to the libmc1322x wiki!
