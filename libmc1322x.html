@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+	<title>LIBMC1322X - Getting Started</title>
+	<meta name="google-site-verification" content="v0f77rQveaDsFoqiBLkdsFkBxLTfaz4JeGpVPVHqpnM" />
+	<meta name="description" content="MC1322x" />
+	<meta name="author" content="Mariano Alvira" />
+	<meta http-equiv="reply-to" content="mar@devl.org" />
+	<meta http-equiv="content-language" content="en" />
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+	<link type="text/css" rel="stylesheet" media="screen" href="stylesheets/screen.css" />
+	<link type="text/css" title="Default" rel="stylesheet" media="screen" href="stylesheets/screen-default.css" />
+	<link type="text/css" title="Gitweb Gray" rel="alternate stylesheet" media="screen" href="stylesheets/screen-gitweb-gray.css" />
+	<link type="text/css" title="Blue" rel="alternate stylesheet" media="screen" href="stylesheets/screen-blue.css" />
+	<link type="text/css" title="Green" rel="alternate stylesheet" media="screen" href="stylesheets/screen-green.css" />
+	<link rel="icon" href="favicon.png" type="image/png" />
+</head>
+
+<body>
+
+<table border="1" summary="Navigation links" class="header" width="100%"><tr><td>
+<!--	<a href="index.html" id="top"><img src="git-logo.png" width="72" height="27" alt="Git"
+		style="border-width:0px;"/></a> -->
+	<span class="hide">:</span>
+	<span class="menu">
+		<a href="index.html">Home</a> |
+<!--		<a href="http://git.or.cz/gitwiki/GitFaq">FAQ</a> | -->
+<!--		<a href="http://git.or.cz/gitwiki">Wiki</a> | -->
+		<a href="http://git.devl.org/?p=malvira/mc1322x-oe.git;a=summary">MC1322x-OE's Gitweb</a> |
+		<a href="http://git.devl.org/?p=malvira/libmc1322x.git;a=summary">libmc1322x's Gitweb | </a>
+		<a href="http://contiki.git.sourceforge.net/git/gitweb.cgi?p=contiki/contiki;a=summary">Contiki's Gitweb</a> |
+		<a href="http://git.devl.org/?p=malvira/linux802154-serialdev.git;a=summary">Linux Serial Gitweb</a>
+	</span>
+</td></tr></table>
+
+<h1>libmc1322x - Getting Started</h1>
+
+<p>libmc1322x is a library, build system, test code, and utilities for
+the <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13224V&fsrch=1">MC13224V</a>
+from Freescale.
+
+<h2>Getting Started</h2>
+
+<p>First clone libmc1322x.git:
+
+<pre>
+$ git clone git://git.devl.org/git/malvira/libmc1322x.git
+</pre>
+
+<p>You need to have sane build environment for the mc13224. If you do
+not, then get it <a href="http://www.codesourcery.com/sgpp/lite/arm/portal/release642">here</a>.
+
+<p>Otherwise, try building the test programs included in libmc1322x
+
+<pre>
+$ cd libmc1322x/tests
+$ make
+</pre>
+
+<p>this will build all the test programs in libmc1322x/tests for each
+board defined in libmc1322x/board. You should now have programs like:
+
+<pre>
+$ ls *.bin
+blink-allio_redbee-dev.bin  blink-red_redbee-dev.bin    nvm-read_redbee-dev.bin   rftest-tx_redbee-dev.bin  tmr-ints_redbee-dev.bin
+blink-allio_redbee-r1.bin   blink-red_redbee-r1.bin     nvm-read_redbee-r1.bin    rftest-tx_redbee-r1.bin   tmr-ints_redbee-r1.bin
+blink-blue_redbee-dev.bin   blink-white_redbee-dev.bin  nvm-write_redbee-dev.bin  romimg_redbee-dev.bin     tmr_redbee-dev.bin
+blink-blue_redbee-r1.bin    blink-white_redbee-r1.bin   nvm-write_redbee-r1.bin   romimg_redbee-r1.bin      tmr_redbee-r1.bin
+blink-green_redbee-dev.bin  flasher_redbee-dev.bin      rftest-rx_redbee-dev.bin  sleep_redbee-dev.bin      uart1-loopback_redbee-dev.bin
+blink-green_redbee-r1.bin   flasher_redbee-r1.bin       rftest-rx_redbee-r1.bin   sleep_redbee-r1.bin       uart1-loopback_redbee-r1.bin
+</pre>
+
+<p>if you only wanted to build binaries for one board you can do:
+
+<pre>
+$ make BOARD=redbee-dev
+</pre>
+
+<p>The set of boards made is defined in the initial line of libmc1322x/board/Makefile.board:
+
+<pre>
+BOARDS := redbee-dev redbee-r1
+</pre> 
+
+<p>edit this line if you want to make a different set of boards.
+
+<h2>Loading images to RAM with mc1322x-load.pl</h2>
+
+<p>You can load programs on to your mc13224 over UART1 with
+mc1322x-load.pl in libmc1322x/tools. If you haven't used
+mc1322x-load.pl before, you will probably need to install a few perl
+modules first. On Debian/Ubuntu you can install the modules with:
+
+<pre>
+sudo aptitude install -y libdevice-serialport-perl libterm-readkey-perl
+</pre>
+
+<p>To run your code on an Econotag:
+
+<pre>
+$ ../tools/mc1322x-load.pl -f rftest-tx_redbee-econotag.bin -t /dev/ttyUSB1
+</pre>
+
+<p>You must make sure that you are using the correct serial
+device. With the econotag, for instance, two serial devices show up if
+you are not using one for openocd. UART1 is usually second device,
+however. Generally, it's best not to assume that a newly plugged in
+device will get a particular number.
+
+<!--<p> you can also run your code using OpenOCD.-->
+
+<h2>Flashing images using flasher.bin and mc1322x-load.pl</h2>
+
+<p><b><em> The following example will flash a program into the NVM storage
+on the mc13224. Be sure that you are familiar with the erase options
+for your hardware.
+</em></b>
+
+<p>The
+program <a href="http://git.devl.org/?p=malvira/libmc1322x.git;a=blob;f=tests/flasher.c;hb=master">libmc1322x/tests/flasher.c</a>
+works with mc1322x-load.pl to flash an executable image into the NVM
+memory of the mc13224.  mc1322x-load.pl first downloads flasher.bin
+using the UART1 bootloader and then sends a second file. Now,
+flasher.bin (which is running on the mc13224), writes this second
+image to NVM. Then on reset or power up, the mc13224 bootloader will
+detect this image, copy it to SRAM, and then execute it.
+
+<p> An example of this procedure is shown below:
+
+<pre>
+$ ./mc1322x-load.pl -f flasher_redbee-econotag.bin -s blink-red_redbee-econotag.bin -t /dev/ttyUSB1
+
+&lt;press reset button&gt;
+
+CONNECT
+Size: 9552 bytes
+Sending flasher.bin
+secondary send...
+.Detecting internal nvm
+nvm_detect returned: 0x00 type is: 0x00000001
+nvm_erase returned: 0x00
+ type is: 0x00000001
+ready
+Size: 4820 bytes
+Sending blink-red.bin
+done sending files.
+len: 000012d4
+ type is: 0x00000001
+nvm_write returned: 0x00
+flasher done
+
+&lt;press reset button&gt;
+
+</pre>
+
+<p>You can also specify additional data to flash from the command line
+(such as hardware MAC address) as follows:
+
+<pre>
+$ ./mc1322x-load.pl -f flasher.bin -s nvm-read.bin -t /dev/ttyUSB0 0x1e000,0x01020304,0x05060708
+
+&lt;press reset button&gt;
+
+....CONNECT
+Size: 9552 bytes
+Sending flasher.bin
+secondary send...
+.Detecting internal nvm
+nvm_detect returned: 0x00 type is: 0x00000001
+nvm_erase returned: 0x00
+ type is: 0x00000001
+ready
+Size: 8916 bytes
+Sending nvm-read.bin
+done sending files.
+sending 0x1e000,0x01020304,0x05060708,
+len: 000022d4
+ type is: 0x00000001
+nvm_write returned: 0x00
+flasher done
+writing addr 0001e000 data 01020304
+writing addr 0001e004 data 05060708
+
+&lt;press reset button&gt;
+
+Detecting internal nvm
+nvm_detect returned: 0x00 type is: 0x00000001
+nvm_read returned: 0x00
+0x01020304
+0x05060708
+0xffffffff
+0xffffffff
+</pre>
+
+<p>this example programs 0x01020304 and 0x05060708 starting at address
+0x1e000.
+
+<p>flashing a 30kB image takes approximately 10 seconds total.
+
+<h3 name="erase">Erasing or invalidating a boot image in NVM</h3>
+
+<p>Just as important as flashing and image is erasing an image. There
+are two good ways to do this:
+
+<ul>
+<li><b>unbrick.bin</b>: if you have JTAG access, the easiest way is to
+  load and exectute <a href="./files/unbrick.bin">unbrick.bin</a>. This
+  is a modified version of nvm-write.c that clobbers the first two bytes
+  of NVM: invalidating any image that resides there.
+  
+<li><b>VREF2 toggle</b>: As the mc13224 exits reset, if VREF2H is low
+  and VREF2L is high, this will signal the bootloader to erase the
+  NVM. 
+  
+  <ul>
+	
+    <li> Redbee Econotag
+      
+      <ul>
+	<li>shorting JP15 and
+	  JP16. <a href="./files/econotag-r2-erase.jpg">Picture</a>.
+	<li>bit-banging with the FT2232. See the <a href="./bbmc.html">bbmc</a> tool.
+      </ul>
+	
+    <li> Redbee Module
+        <ul>
+             <li> Flip erase dip switches to erase
+	</ul>
+  </ul>
+      
+</ul>
+	
+	
+<h2>Incorporating libmc1322x into your own code</h2>
+
+<p>The best way to incorporate libmc1322x into your code is as a git
+submodule:
+
+<pre>
+$ mkdir newproject
+$ cd newproject
+$ git init
+Initialized empty Git repository in /home/malvira/newproject/.git/
+$ git submodule add git://git.devl.org/git/malvira/libmc1322x.git libmc1322x
+</pre>
+
+<p>This will add libmc1322x to your repository. Now to setup the
+Makefile:
+
+<pre>
+$ cp libmc1322x/tests/Makefile .
+</pre>
+
+<p>You need to edit the Makefile to point MC1322X to your libmc1322x
+submodule.
+
+<p>change:
+
+<pre>
+MC1322X := ..
+</pre>
+
+<p>to
+
+<pre>
+MC1322X := libmc1322x
+</pre>
+
+<p>or to wherever you've located the submodule
+
+<p>you also need to edit COBJS and TARGETS accordings. COBJS are all
+of your common code for any of your programs and are rebuilt for each
+board. TARGETS are the names of your programs.
+
+<p>For instance, say you have a common routine that prints a welcome
+message and it is used by two programs a and b. You would add common.o
+to COBJS:
+
+<pre>
+   COBJS:= common.o
+</pre>
+
+<p>and your target line would read:
+
+<pre>
+   TARGETS := a b 
+</pre>
+
+<p>Since COBJS are made for each board, it is ok to have board
+specific code in there. As an example, tests uses this in tests.c to
+print the name of the board in your welcome message. You could also
+use to have different GPIO mappings between boards.
+
+
+<h2>Sending and Receiving packets with the MC13224</h2>
+
+<p>Sending and receiving packets with the MC13224 is straightforward
+using libmc1322x. The maca driver keeps internally a fixed pool of
+packets. A packet looks as follows:
+
+<pre>
+struct packet {
+        uint8_t length; 
+
+        /* offset into data for first byte of the packet payload */
+        /* On TX this should be 0 */
+        /* On RX this should be 1 since the maca puts the length as the first byte*/
+
+        uint8_t offset; 	
+
+        uint8_t data[MAX_PAYLOAD_SIZE+2+1]; /* +2 for FCS; + 1 since maca returns the length as the first byte */
+};
+typedef struct packet packet_t;
+</pre>
+
+<p> you initialize the radio hardware:
+
+<pre>
+	trim_xtal();
+
+	vreg_init();
+
+	maca_init();
+
+	set_channel(0);  /* 802.15.4 channel 11 */
+	set_power(0x12); /* 0x12 is the highest, 4.5dBm */
+</pre>
+
+<p> <b>trim_xtal()</b> trims the on-board crystal to exactly 24
+MHz. <b>vreg_init()</b> enables the voltage regulators for the
+NVM. <b>maca_init()</b> initializes the radio hardware and starts the
+interrupt driven receive and transmit cycle.
+
+<p> To send a packet in your main code, you request a free packet
+using <b>get_free_packet()</b>, which returns a pointer the packet
+(which isn't free anymore, so don't lose it!) or NULL (if there are no
+free packets available). You then fill the packet however you choose,
+set the length, set the offset to 0, and call <b>tx_packet()</b> and
+pass it the pointer to the packet you want
+transmitted. <b>tx_packet()</b> inserts the packet into the driver's
+transmit queue and the radio will transmit it as soon as possible.
+
+<pre>
+  p = get_free_packet();
+  
+  if(p) {
+        fill_packet(p);
+        tx_packet(p);
+  } else {
+        printf("can't get free packet\n");
+  }
+</pre>
+
+<p>packets are received automatically and stored in the receive
+queue. rx_head is the head of the queue and is non-zero if there is a
+packet waiting. You can test for this if you'd like. To receive the
+packet you call <b>rx_packet()</b>, which returns a pointer to the packet or
+NULL. Like before, the returned packet is removed from the receive
+queue --- it is not free yet. You can then do what you like to the
+packet. The payload starts at p->offset and is p->length long. When
+you are done, free the packet with <b>free_packet()</b>:
+
+<pre>
+if((p = rx_packet())) {
+    /* print and free the packet */
+    print_packet(p);
+    free_packet(p);
+}
+</pre>
+
+<p>That's it! Now go do lots of wireless things!
+
+<div class="footer">
+	<span class="menu">
+		This page is maintained by Mariano Alvira. Please email me
+		at <a href="mailto:mar@devl.org">mar@devl.org</a>
+		with patches, suggestions and comments.
+	</span>
+</div>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-9770084-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+</body>
+</html>
+
+<!--  LocalWords:  FAQ Wiki OE's Gitweb tests's USB RGB Freescale MC toolchain
+ -->
+<!--  LocalWords:  Openembedded mc oe bootloader pl QEMU qemu NVM uart loopback
+ -->
+<!--  LocalWords:  rftest rx tx onboard Redwire freescale pinouts GPLv Alvira
+ -->
+<!--  LocalWords:  Petr Baudis Fonseca ELinks Freaklabs org zigbee rom init ft
+ -->
+<!--  LocalWords:  NVMSetSVar Freescale's Gadgetworks com jeffw FreeRTOS glibc
+ -->
+<!--  LocalWords:  OpenOCD interworking linux gcc fno ffixed msoft mcpu tdmi fb
+ -->
+<!--  LocalWords:  mthumb interwork armv mcallee mtune src lds contiki cpu bb
+ -->
+<!--  LocalWords:  TestTool GPIO nvm romimg bps hardcoded IP
+ -->

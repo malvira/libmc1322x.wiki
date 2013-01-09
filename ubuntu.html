@@ -1,0 +1,112 @@
+<h1> Startup Guide for the MC13224v on Ubuntu and Debian using OpenEmbedded</h1>
+
+<p>by <a href="lu@goodxense.com">George Lu</a> of <a href="http://www.goodxense.com">goodXense</a>.
+
+<p>Python 2.6 is required. Ubuntu 9.10 already has Python 2.6, which
+is convenient. However, you could install python-psyco which works fine
+in Ubuntu 8.04. This instruction also has been used on a Debian Lenny.</p>
+
+<p>On Debian-Lenny on AMD64, python-psyco does not work. Follow <a href="http://nomo17k.wordpress.com/2010/03/13/installing-python-2-6-from-source-on-debian-lenny-amd64/" rel="nofollow">this instruction</a> to compile and install Python 2.6.</p>
+
+<h1><a name="RedBeeDevelopmentEnvironment-SettingupOpenEmbedded"></a>Setting up OpenEmbedded</h1>
+
+<h2><a name="RedBeeDevelopmentEnvironment-aptget&#39;ableOpenembedded(Reference"></a>apt-get&#39;able Openembedded (<a href="http://blog.leggewie.org/?p=39" rel="nofollow">Reference</a>)</h2>
+
+<p>System-Admin-Software Sources: &quot;Other Software&quot; tab, add &quot;deb <a href="http://oss.leggewie.org/oe/deb" rel="nofollow">http://oss.leggewie.org/oe/deb</a> ./&quot;</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java"># sudo aptitude update<br># sudo aptitude install openembedded-minimal<br></pre>
+</div></div>
+
+<p>Install Psyco Python JIT compiler. Psyco works on 32-bit x86 platforms only. </p>
+
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">$ sudo aptitude install python-psyco<br></pre>
+</div></div>
+
+<p>On Ubuntu, check that /bin/sh (ls -l /bin/sh) is not symbolically
+linked to dash. &quot;dash&quot; is a POSIX compliant shell that is much smaller
+than &quot;bash&quot; – however some broken shell scripts still make use of bash
+extensions while calling into /bin/sh. To work around this issue call
+&quot;sudo dpkg-reconfigure dash&quot; and select No when it asks you to install
+dash as /bin/sh.</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">$ sudo /sbin/sysctl vm.mmap_min_addr=0<br></pre>
+</div></div>
+<p>Add this following line to /etc/sysctl.conf to make this permanent:<br>
+vm.mmap_min_addr = 0</p>
+
+<p>You need a /usr/share/sources directory with write permission by you.  If it does not exist:</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">sudo mkdir /usr/share/sources<br>sudo chmod 777 /usr/share/sources<br></pre>
+</div></div>
+
+<h1><a name="RedBeeDevelopmentEnvironment-InstallMC1322xOEOverlay"></a>Install MC1322x-OE Overlay </h1>
+
+<p>The instructions here are from <a href="http://mc1322x.devl.org/" rel="nofollow">http://mc1322x.devl.org/</a></p>
+
+<p>The part about getting code is (do this while at the home directory of user, or /home/user):</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">$ git clone git:<span class="code-comment">//<a href="http://git.devl.org/git/malvira/mc1322x-oe.git">git.devl.org/git/malvira/mc1322x-oe.git</a></span><br></pre>
+</div></div>
+<p>After executing the line, cd into mc1322x-oe and follow the instruction in README:</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">Then run setup.sh to get the bitbake and openembedded submodules.<br><br>Then source the profile to get going:<br><br>  $ . profile<br><br>Then build the tests:<br><br>  $ bitbake mc1322x-tests<br>
+
+</pre>
+</div></div>
+
+<p>This bitbake command is a package building process, consisting of
+278 tasks. It will fetch source code packages from Internet,
+patch/configure/compile/install them. It took about 5 hours on my Dell
+Notebook. </p>
+
+<h1><a name="RedBeeDevelopmentEnvironment-Addingthetoolchaintoyourpath"></a>Adding the tool chain to your path</h1>
+
+<p>I added the tool chain by creating symbolic links in /usr/local/bin:</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">cd /usr/local/bin<br>sudo ln -s /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm* .<br></pre>
+</div></div>
+<p>To verify:</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">ls -l /usr/local/bin<br>total 28<br>lrwxrwxrwx 1 root root 62 2010-01-30 23:10 arm-linux-addr2line -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-addr2line<br>lrwxrwxrwx 1 root root 55 2010-01-30 23:10 arm-linux-ar -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-ar<br>
+
+lrwxrwxrwx 1 root root 55 2010-01-30 23:10 arm-linux-as -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-as<br>lrwxrwxrwx 1 root root 56 2010-01-30 23:10 arm-linux-c++ -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-c++<br>
+
+lrwxrwxrwx 1 root root 60 2010-01-30 23:10 arm-linux-c++filt -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-c++filt<br>lrwxrwxrwx 1 root root 56 2010-01-30 23:10 arm-linux-cpp -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-cpp<br>
+
+lrwxrwxrwx 1 root root 56 2010-01-30 23:10 arm-linux-g++ -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-g++<br>lrwxrwxrwx 1 root root 56 2010-01-30 23:09 arm-linux-gcc -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-gcc<br>
+
+lrwxrwxrwx 1 root root 62 2010-01-30 23:10 arm-linux-gcc-4.3.2 -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-gcc-4.3.2<br>lrwxrwxrwx 1 root root 59 2010-01-30 23:10 arm-linux-gccbug -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-gccbug<br>
+
+lrwxrwxrwx 1 root root 57 2010-01-30 23:10 arm-linux-gcov -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-gcov<br>lrwxrwxrwx 1 root root 58 2010-01-30 23:10 arm-linux-gprof -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-gprof<br>
+
+lrwxrwxrwx 1 root root 55 2010-01-30 23:10 arm-linux-ld -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-ld<br>lrwxrwxrwx 1 root root 55 2010-01-30 23:10 arm-linux-nm -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-nm<br>
+
+lrwxrwxrwx 1 root root 60 2010-01-30 23:10 arm-linux-objcopy -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-objcopy<br>lrwxrwxrwx 1 root root 60 2010-01-30 23:10 arm-linux-objdump -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-objdump<br>
+
+lrwxrwxrwx 1 root root 59 2010-01-30 23:10 arm-linux-ranlib -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-ranlib<br>lrwxrwxrwx 1 root root 60 2010-01-30 23:10 arm-linux-readelf -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-readelf<br>
+
+lrwxrwxrwx 1 root root 57 2010-01-30 23:10 arm-linux-size -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-size<br>lrwxrwxrwx 1 root root 60 2010-01-30 23:10 arm-linux-strings -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-strings<br>
+
+lrwxrwxrwx 1 root root 58 2010-01-30 23:10 arm-linux-strip -&gt; /home/user/mc1322x-oe/tmp/cross/armv4t/bin/arm-linux-strip<br></pre>
+</div></div>
+
+
+<h1><a name="RedBeeDevelopmentEnvironment-InstallDeviceSerialPortforPerl"></a>Install Device-SerialPort for Perl</h1>
+<p>Use System-&gt;Administration-&gt;Synaptic Package Manager to search and install <b>libdevice-serialport-perl</b> (should be 1.04).  This is needed by <a href="http://mc1322x-load.pl">mc1322x-load.pl</a> to program the mote.</p>
+
+
+
+<p>On Debian Lenny you also need to install TermReadKey:</p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java"># apt-get install libterm-readline-perl-perl<br></pre>
+</div></div>
+
+<h1><a name="RedBeeDevelopmentEnvironment-libmc1322x"></a>libmc1322x</h1>
+<p>See instruction on <a href="http://mc1322x.devl.org/libmc1322x.html" rel="nofollow">http://mc1322x.devl.org/libmc1322x.html</a><br>
+Make soft link for <a href="http://mc1322x-load.pl">mc1322x-load.pl</a> in /usr/local/bin  </p>
+<div class="code panel" style="border-width: 1px;"><div class="codeContent panelContent">
+<pre class="code-java">$ cd /usr/local/bin<br>$ sudo ln -s ~/libmc1322x/tools/<a href="http://mc1322x-load.pl">mc1322x-load.pl</a> .<br></pre>
+</div></div>
+
+<h1><a name="RedBeeDevelopmentEnvironment-VerifyUSBConnection"></a></h1><br>

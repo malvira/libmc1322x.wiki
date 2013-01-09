@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+	<title>Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware</title>
+	<meta name="google-site-verification" content="v0f77rQveaDsFoqiBLkdsFkBxLTfaz4JeGpVPVHqpnM" />
+	<meta name="description" content="MC1322x" />
+	<meta name="author" content="Mariano Alvira" />
+	<meta http-equiv="reply-to" content="mar@devl.org" />
+	<meta http-equiv="content-language" content="en" />
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+	<link type="text/css" rel="stylesheet" media="screen" href="stylesheets/screen.css" />
+	<link type="text/css" title="Default" rel="stylesheet" media="screen" href="stylesheets/screen-default.css" />
+	<link type="text/css" title="Gitweb Gray" rel="alternate stylesheet" media="screen" href="stylesheets/screen-gitweb-gray.css" />
+	<link type="text/css" title="Blue" rel="alternate stylesheet" media="screen" href="stylesheets/screen-blue.css" />
+	<link type="text/css" title="Green" rel="alternate stylesheet" media="screen" href="stylesheets/screen-green.css" />
+	<link rel="icon" href="favicon.png" type="image/png" />
+</head>
+
+<body>
+
+<table border="1" summary="Navigation links" class="header" width="100%"><tr><td>
+<!--	<a href="index.html" id="top"><img src="git-logo.png" width="72" height="27" alt="Git"
+		style="border-width:0px;"/></a> -->
+	<span class="hide">:</span>
+	<span class="menu">
+		<a href="index.html">Home</a> |
+<!--		<a href="http://git.or.cz/gitwiki/GitFaq">FAQ</a> | -->
+<!--		<a href="http://git.or.cz/gitwiki">Wiki</a> | -->
+		<a href="http://git.devl.org/?p=malvira/mc1322x-oe.git;a=summary">MC1322x-OE's Gitweb</a> |
+		<a href="http://git.devl.org/?p=malvira/libmc1322x.git;a=summary">libmc1322x's Gitweb | </a>
+		<a href="http://contiki.git.sourceforge.net/git/gitweb.cgi?p=contiki/contiki;a=summary">Contiki's Gitweb</a>|
+		<a href="http://git.devl.org/?p=malvira/linux802154-serialdev.git;a=summary">Linux Serial Gitweb</a>
+	</span>
+</td></tr></table>
+
+<h1>Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware</h1>
+
+<h2>Getting Started</h2>
+
+<p>Clone linux802154-serialdev.git:
+
+<pre>
+$ git clone git://git.devl.org/git/malvira/linux802154-serialdev.git
+</pre>
+
+<p><tt>cd</tt> into the clone and run <tt>make</tt>
+
+<pre>
+$ cd linux802154-serialdev
+$ make
+</pre>
+
+<p>The Makefile will initialize the libmc1322x submodule.
+
+<p>Now connect some Redbees (or other mc13224 hardware) and program them.
+
+<h2>Linux</h2>
+
+<p>Then go through the <a href="http://sourceforge.net/apps/trac/linux-zigbee/wiki/WikiStart">Linux 802.15.4 Getting Started</a> page.
+
+<p>You need a new kernel and a set of userspace utils. Then you'll be able to make 802.15.4 network devices:
+
+<pre>
+$  iz list
+wpan0
+    link: IEEE 802.15.4 MAC interface
+    phy wpan-phy2
+    hw de:ad:be:af:ca:fe:ba:be pan 0xffff short 0xffff
+wpan1
+    link: IEEE 802.15.4 MAC interface
+    phy wpan-phy4
+    hw ca:fe:ca:fe:ca:fe:ca:fe pan 0xffff short 0xffff
+wpan2
+    link: IEEE 802.15.4 MAC interface
+    phy wpan-phy6
+    hw be:be:be:be:be:be:be:be pan 0x0777 short 0x8002
+
+$ ifconfig
+wpan0     Link encap:UNSPEC  HWaddr DE-AD-BE-AF-CA-FE-BA-BE-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING NOARP  MTU:127  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:389 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:10 
+          RX bytes:0 (0.0 B)  TX bytes:6713 (6.5 KiB)
+
+wpan1     Link encap:UNSPEC  HWaddr CA-FE-CA-FE-CA-FE-CA-FE-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING NOARP  MTU:127  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:2027 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:10 
+          RX bytes:0 (0.0 B)  TX bytes:36826 (35.9 KiB)
+
+wpan2     Link encap:UNSPEC  HWaddr BE-BE-BE-BE-BE-BE-BE-BE-00-00-00-00-00-00-00-00  
+          UP BROADCAST RUNNING NOARP  MTU:127  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:32 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:10 
+          RX bytes:0 (0.0 B)  TX bytes:682 (682.0 B)
+</pre>
+
+<h2>Receiving EVERYTHING</h2>
+
+<p>If you want to use the linux 802.15.4 stack as a sniffer then you
+just need to add the wpan-phy device as a monitor:
+
+<pre>
+
+# iz listphy
+wpan-phy0  IEEE 802.15.4 PHY object
+    page: 0  channel: n/a
+    channels on page 0: 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+# iz monitor wpan-phy0
+Registered new monitor ('wpanmon0') on phy wpan-phy0
+# ifconfig wpanmon0 up
+
+</pre>
+
+<p>Then you can use wireshark on wpanmon0 to see all all of the 802.15.4 data.
+
+<div class="footer">
+	<span class="menu">
+		This page is maintained by Mariano Alvira. Please email me
+		at <a href="mailto:mar@devl.org">mar@devl.org</a>
+		with patches, suggestions and comments.
+	</span>
+</div>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-9770084-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+</body>
+</html>
+
+<!--  LocalWords:  FAQ Wiki OE's Gitweb tests's USB RGB Freescale MC toolchain
+ -->
+<!--  LocalWords:  Openembedded mc oe bootloader pl QEMU qemu NVM uart loopback
+ -->
+<!--  LocalWords:  rftest rx tx onboard Redwire freescale pinouts GPLv Alvira
+ -->
+<!--  LocalWords:  Petr Baudis Fonseca ELinks Freaklabs org zigbee rom init ft
+ -->
+<!--  LocalWords:  NVMSetSVar Freescale's Gadgetworks com jeffw FreeRTOS glibc
+ -->
+<!--  LocalWords:  OpenOCD interworking linux gcc fno ffixed msoft mcpu tdmi fb
+ -->
+<!--  LocalWords:  mthumb interwork armv mcallee mtune src lds contiki cpu bb
+ -->
+<!--  LocalWords:  TestTool GPIO nvm romimg bps hardcoded IP
+ -->
