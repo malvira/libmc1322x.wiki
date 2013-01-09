@@ -1,53 +1,20 @@
-<?xml version="1.0" encoding="iso-8859-1" ?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-<head>
-	<title>Freescale MC1322x Series ARM7 802.15.4 Processor</title>
-	<meta name="google-site-verification" content="v0f77rQveaDsFoqiBLkdsFkBxLTfaz4JeGpVPVHqpnM" />
-	<meta name="description" content="MC1322x" />
-	<meta name="author" content="Mariano Alvira" />
-	<meta http-equiv="reply-to" content="mar@devl.org" />
-	<meta http-equiv="content-language" content="en" />
-	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
-	<link type="text/css" rel="stylesheet" media="screen" href="stylesheets/screen.css" />
-	<link type="text/css" title="Default" rel="stylesheet" media="screen" href="stylesheets/screen-default.css" />
-	<link type="text/css" title="Gitweb Gray" rel="alternate stylesheet" media="screen" href="stylesheets/screen-gitweb-gray.css" />
-	<link type="text/css" title="Blue" rel="alternate stylesheet" media="screen" href="stylesheets/screen-blue.css" />
-	<link type="text/css" title="Green" rel="alternate stylesheet" media="screen" href="stylesheets/screen-green.css" />
-	<link rel="icon" href="favicon.png" type="image/png" />
-</head>
+Freescale MC1322x Series ARM7 802.15.4 Processor
+================================================
 
-<body>
+The purpose of this site is to develop Open Source tools and hardware
+for the Freescale
+[MC13224V](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13224V)
+and
+[MC13226V](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13226V)
+processor.
 
-<table border="1" summary="Navigation links" class="header" width="100%"><tr><td>
-<!--	<a href="index.html" id="top"><img src="git-logo.png" width="72" height="27" alt="Git"
-		style="border-width:0px;"/></a> -->
-	<span class="hide">:</span>
-	<span class="menu">
-		<a href="index.html">Home</a> |
-<!--		<a href="http://git.or.cz/gitwiki/GitFaq">FAQ</a> | -->
-<!--		<a href="http://git.or.cz/gitwiki">Wiki</a> | -->
-		<a href="http://git.devl.org/?p=malvira/mc1322x-oe.git;a=summary">MC1322x-OE's Gitweb</a> |
-		<a href="http://git.devl.org/?p=malvira/libmc1322x.git;a=summary">libmc1322x's Gitweb | </a>
-		<a href="http://contiki.git.sourceforge.net/git/gitweb.cgi?p=contiki/contiki;a=summary">Contiki's Gitweb</a> |
-		<a href="http://git.devl.org/?p=malvira/linux802154-serialdev.git;a=summary">Linux Serial Gitweb</a>
-	</span>
-</td></tr></table>
+Guides and Documentation
+------------------------
 
-<h1>Using the Freescale MC1322x Series ARM7 Processor with integrated 802.15.4</h1>
+ * [[MC13224 Hardware Guide|hardware.md]] - list of MC13224 hardware and development kits available from a variety of vendors.
 
-<p>The purpose of this site is to
-develop <a href="http://www.opensource.org/">Open Source</a> tools and
-hardware for the
-Freescale <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13224V&fsrch=1">MC13224V</a>
- and <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13226V&fsrch=1">MC13226V</a> processor.
+ * [[Linux and Windows Toolchain|toolchain.md]]"> - the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
 
-<h2>Guides and Documentation</h2>
-
-<ul>
-<li> <a href="./hardware.html">MC13224 Hardware Guide</a> - list of MC13224 hardware and development kits available from a variety of vendors.
-<li> <a href="./toolchain.md">Linux and Windows Toolchain</a> - the preferred pre-built toolchain for Linux and Window from <a href="http://www.codesourcery.com">Codesourcery</a>.
 <li> <a href="https://gist.github.com/1854389"> Mac OSX setup guide - building from scratch </a> - Building the toolchain from scratch for Mac OSX 
 <li> <a href="./mac.html">Mac OSX setup guide - using ports</a> - toolchain and openocd setup for Mac using Ports. 
 <li> <a href="./libmc1322x.html">Getting started with libmc1322x </a> - how to build test programs and your own code using libmc1322x.
