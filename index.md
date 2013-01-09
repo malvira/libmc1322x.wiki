@@ -13,33 +13,35 @@ Guides and Documentation
 
  * [[MC13224 Hardware Guide|hardware.md]] - list of MC13224 hardware and development kits available from a variety of vendors.
 
- * [[Linux and Windows Toolchain|toolchain.md]]"> - the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
+ * [[Linux and Windows Toolchain|toolchain.md]] - the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
 
-<li> <a href="https://gist.github.com/1854389"> Mac OSX setup guide - building from scratch </a> - Building the toolchain from scratch for Mac OSX 
-<li> <a href="./mac.html">Mac OSX setup guide - using ports</a> - toolchain and openocd setup for Mac using Ports. 
-<li> <a href="./libmc1322x.html">Getting started with libmc1322x </a> - how to build test programs and your own code using libmc1322x.
-<li> <a href="./beekit.md">Beekit with Econotags Quickstart </a> - steps to take to use BeeKit with Econotags.
-<li> <a href="./openocd.html">OpenOCD and the MC13224 quick start</a> - OpenOCD walkthrough
-<li> <a href="./eclipse.md">Setting up Eclipse and the Econotag</a> - how to setup OpenOCD, GDB, and Eclipse to use with the Econotag.
-<li> <a href="./bbmc.html">BBMC - Bitbang the mc13224v </a> - building and using the bbmc utility to erase and reset the mc13224 with FTDI controllers. 
-<li> <a href="./linux802154-serialdev.html">Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware</a>
-<li> <a href="./wireshark.md">Sniffing with Wireshark</a> - two ways to use wireshark with the mc13224v.
-<li> <a href="./doc/doc.md">HOWTO write and submit docs</a> - how to help by writing documentation 
-<li> <a href="./repos/contiki-mc1322x/cpu/mc1322x/doc/rpl-tutorial.md">HOWTO setup a Contiki RPL network of econotags</a> - set up your Contiki RPL 6LowPAN of econotags 
-<li> <a href="./repos/contiki-mc1322x/cpu/mc1322x/doc/rest-tutorial.md">HOWTO REST/CoAP</a> - try out the Contiki COAP application layer 
-<li> <a href="./files/MC1322xRM-r0.pdf">Early revision MC13224v datasheet</a> - contains documentation that isn't present in later revisions.
-<li> <a href="./files/qc-2010.pdf">QuahogCon 2010 slides</a> - good overview of the MC1322x project and how to use the hardware.
-<li> <a href="./files/bsm-2010.pdf">Boston Security Meetup slides</a> - another talk about the  MC1322x project.
-</ul>
+ * [Mac OSX setup guide](https://gist.github.com/1854389) - Building the toolchain from scratch for Mac OSX 
 
-<h2> Projects </h2>
-<ul>
+ * [[Mac OSX setup guide|mac.md]] - setup the toolchain and openocd setup for Mac using Ports. 
+ * [[Getting started with libmc1322x|libmc1322x.md]] - how to build test programs and your own code using libmc1322x.
+ * [[Beekit with Econotags Quickstart|beekit.md]] - steps to take to use BeeKit with Econotags.
+ * [[OpenOCD|openocd.md]] - OpenOCD with mc13224v walkthrough
+ * [[Setting up Eclipse and the Econotag|eclipse.md]] - how to setup OpenOCD, GDB, and Eclipse to use with the Econotag.
+ * [[BBMC|bbmc.md]] - building and using the bbmc utility to erase and reset the mc13224 with FTDI controllers. 
+ * [[Linux 802.15.4 Driver|linux802154-serialdev.md]] - Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware.
+ * [[Sniffing with Wireshark|wireshark.md]] - two ways to use wireshark with the mc13224v.
+ * [[HOWTO setup a Contiki RPL network of econotags|./repos/contiki-mc1322x/cpu/mc1322x/doc/rpl-tutorial.md]] - set up your Contiki RPL 6LowPAN of econotags 
+ * [[HOWTO REST/CoAP|./repos/contiki-mc1322x/cpu/mc1322x/doc/rest-tutorial.md]] - try out the Contiki COAP application layer 
+ * [[Early revision MC13224v datasheet|./files/MC1322xRM-r0.pdf]] - contains documentation that isn't present in later revisions.
+ * [[QuahogCon 2010 slides|./files/qc-2010.pdf]] - good overview of the MC1322x project and how to use the hardware.
+ * [[Boston Security Meetup slides|./files/bsm-2010.pdf]] - another talk about the  MC1322x project.
+
+Projects
+--------
+
+* 
 <li> <a href="http://www.sics.se/contiki/wiki/index.php/Mobile_Econotag">
 Mobilize your econotag</a>: Low power operation with Contiki/RPL and
 Econotags
-<li> <a href="./econotag-antenna-hack.html">
+* <li> <a href="./econotag-antenna-hack.html">
 Modify econotag with SMA connector</a>: hack off the PCB antenna and use an SMA connector instead: great way to test different antennas.
-<li> <a href="./projects/coap-fob.md">Wireless Key Fob for Your Car
+
+* <li> <a href="./projects/coap-fob.md">Wireless Key Fob for Your Car
 Using Contiki and CoAP</a> - Wirelessly enable your car using ipv6 and AES encryption.
 </ul>
 
