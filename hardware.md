@@ -1,58 +1,20 @@
-<?xml version="1.0" encoding="iso-8859-1" ?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-<head>
-	<title>MC13224 Hardware</title>
-	<meta name="google-site-verification" content="v0f77rQveaDsFoqiBLkdsFkBxLTfaz4JeGpVPVHqpnM" />
-	<meta name="description" content="MC1322x" />
-	<meta name="author" content="Mariano Alvira" />
-	<meta http-equiv="reply-to" content="mar@devl.org" />
-	<meta http-equiv="content-language" content="en" />
-	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
-	<link type="text/css" rel="stylesheet" media="screen" href="stylesheets/screen.css" />
-	<link type="text/css" title="Default" rel="stylesheet" media="screen" href="stylesheets/screen-default.css" />
-	<link type="text/css" title="Gitweb Gray" rel="alternate stylesheet" media="screen" href="stylesheets/screen-gitweb-gray.css" />
-	<link type="text/css" title="Blue" rel="alternate stylesheet" media="screen" href="stylesheets/screen-blue.css" />
-	<link type="text/css" title="Green" rel="alternate stylesheet" media="screen" href="stylesheets/screen-green.css" />
-	<link rel="icon" href="favicon.png" type="image/png" />
-</head>
+MC13224 Hardware Guide
+=======================
 
-<body>
+This is the MC13224v Hardware Guide. The purpose of this page is to
+catalog and document all the known available hardware based on the
+MC13224.
 
-<table border="1" summary="Navigation links" class="header" width="100%"><tr><td>
-<!--	<a href="index.html" id="top"><img src="git-logo.png" width="72" height="27" alt="Git"
-		style="border-width:0px;"/></a> -->
-	<span class="hide">:</span>
-	<span class="menu">
-		<a href="index.html">Home</a> |
-<!--		<a href="http://git.or.cz/gitwiki/GitFaq">FAQ</a> | -->
-<!--		<a href="http://git.or.cz/gitwiki">Wiki</a> | -->
-		<a href="http://git.devl.org/?p=malvira/mc1322x-oe.git;a=summary">MC1322x-OE's Gitweb</a> |
-		<a href="http://git.devl.org/?p=malvira/libmc1322x.git;a=summary">libmc1322x's Gitweb | </a>
-		<a href="http://contiki.git.sourceforge.net/git/gitweb.cgi?p=contiki/contiki;a=summary">Contiki's Gitweb</a> |
-		<a href="http://git.devl.org/?p=malvira/linux802154-serialdev.git;a=summary">Linux Serial Gitweb</a>
-	</span>
-</td></tr></table>
+Quicks links to each manufacturer's section
+-------------------------------------------
 
-<h1>MC13224 Hardware Guide</h1>
-
-<p> This is the MC13224v Hardware Guide. The purpose of this page is
-to catalog and document all the known available hardware based on the
-MC13224. 
-
-<p><em> Full disclosure: The author is a full partner in Redwire, LLC
-and is totally biased. He thinks you should go to the store right now
-and spend lots of money on their products. He will try to be as fair
-as possible when presenting products from other manufacturers. Send
-patches and suggestions to mc1322x@devl.org</em>
-
-<h2> Quicks links to each manufacturer's section: </h2>
 <ul>
-<li> <a href="http://www.redwirellc.com/store">Redwire</a>
-  <ul>
-    <li> <a href="#econotag">Econotag</a>:  ~$55. inexpensive stand-alone dev. kit. Easy JTAG debugging. No extra programming hardware needed. Open Hardware released under CC-BY-SA.
-    <li> <a href="#module">Redbee Module</a>: ~$45. connector-ized module. 
+<li> 
+[Redwire](http://www.redwirellc.com/store)
+
+ * [Econotag][econotag]:  ~$55. inexpensive stand-alone dev. kit. Easy JTAG debugging. No extra programming hardware needed. Open Hardware released under CC-BY-SA.
+
+<li> <a href="#module">Redbee Module</a>: ~$45. connector-ized module. 
     <li> <a href="#dev">Redbee Dev</a>: ~$55. simple development board for the Redbee Module.
     <li> <a href="#qcbadge">QuahogCon 2010 Badge</a>: Econotag with batteries. Precursor to the EconoMOTE. Open Hardware released under CC-BY-SA.
   </ul>
@@ -97,6 +59,7 @@ bundles. From <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp
 
 <h2><a href="http://www.redwirellc.com/store">Redwire</a></h2>
 
+[econotag]
 <h3 id="econotag">Redwire Econotag: buy now from <a href="http://www.redwirellc.com/store/node/1">Redwire</a><br>
 
 <a href="./files/econotag-r2-top.jpg"><img src="./files/econotag-r2-top.jpg" width="25%"></a>
