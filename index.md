@@ -54,9 +54,9 @@ Firmware that implements the Linux 802.15.4 serial device driver.
 QEMU
 ----
 
-'''
+```
 $ git clone git://git.devl.org/git/malvira/qemu.git
-'''
+```
 
 Very basic support for qemu. No peripherals yet, but you can load
 images to address 0x00000000 and 0x00400000.
@@ -78,21 +78,21 @@ The mailing list for this project is
 the [archives](http://devl.org/pipermail/mc1322x).
 
 
-<h2 id="links">Links</h2>
+Links
+------
 
-[Jcoap](http://code.google.com/p/jcoap/): open source COAP-HTTP proxy
-[open-mc13224v](http://code.google.com/p/open-mc13224v): more open source mc1322x code
-[Freaklabs.org](http://freaklabs.org/): open source zigbee stack
-[Contiki](http://www.sics.se/contiki/): open source networking operating system
-[Open-ZB](http://www.open-zb.net/): open zigbee 
-[Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13224V&fsrch=1"): product page for the MC13224V
-
-[Yargarto](http://www.yagarto.de/index.html"): ARM toolchain for windows and mac.
-[Linux 802.15.4](http://apps.sourceforge.net/trac/linux-zigbee/): stack
-[python-on-a-chip](http://code.google.com/p/python-on-a-chip/)
-[Libcoap](http://sourceforge.net/projects/libcoap/): CoAP stack in C
-[Copper](https://addons.mozilla.org/en-US/firefox/addon/copper-270430/): CoAP plugin for Firefox
-[Californium](http://people.inf.ethz.ch/mkovatsc/californium.php): CoAP Java server
-[Coapy](http://coapy.sourceforge.net/): CoAP stack in Python
-[Kunen toolchain](http://www.kunen.org/uC/gnu_tool.html) Bare metal ARM toolchain
+ * [Jcoap](http://code.google.com/p/jcoap/): open source COAP-HTTP proxy
+ * [open-mc13224v](http://code.google.com/p/open-mc13224v): more open source mc1322x code
+ * [Freaklabs.org](http://freaklabs.org/): open source zigbee stack
+ * [Contiki](http://www.sics.se/contiki/): open source networking operating system
+ * [Open-ZB](http://www.open-zb.net/): open zigbee 
+ * [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13224V&fsrch=1"): product page for the MC13224V
+ * [Yargarto](http://www.yagarto.de/index.html"): ARM toolchain for windows and mac.
+ * [Linux 802.15.4](http://apps.sourceforge.net/trac/linux-zigbee/): stack
+ * [python-on-a-chip](http://code.google.com/p/python-on-a-chip/)
+ * [Libcoap](http://sourceforge.net/projects/libcoap/): CoAP stack in C
+ * [Copper](https://addons.mozilla.org/en-US/firefox/addon/copper-270430/): CoAP plugin for Firefox
+ * [Californium](http://people.inf.ethz.ch/mkovatsc/californium.php): CoAP Java server
+ * [Coapy](http://coapy.sourceforge.net/): CoAP stack in Python
+ * [Kunen toolchain](http://www.kunen.org/uC/gnu_tool.html) Bare metal ARM toolchain
 
