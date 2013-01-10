@@ -8,11 +8,10 @@ MC13224.
 Quicks links to each manufacturer's section
 -------------------------------------------
 
-<ul>
-<li> 
-[Redwire](http://www.redwirellc.com/store)
+###[Redwire](http://www.redwirellc.com/store)
 
- * [Econotag][econotag]:  ~$55. inexpensive stand-alone dev. kit. Easy JTAG debugging. No extra programming hardware needed. Open Hardware released under CC-BY-SA.
+ * [Econotag](#econotag):  ~$55. inexpensive stand-alone dev. kit. Easy JTAG debugging. No extra programming hardware needed. Open Hardware released under CC-BY-SA.
+
 
 <li> <a href="#module">Redbee Module</a>: ~$45. connector-ized module. 
     <li> <a href="#dev">Redbee Dev</a>: ~$55. simple development board for the Redbee Module.
@@ -21,7 +20,7 @@ Quicks links to each manufacturer's section
 <li> <a href="http://www.cel.com/">CEL</a>
   <ul>
     <li> <a href="#freestar">FreeStar Pro</a>: ~$27. inexpensive FCC approved module. Has PA. Needs to be soldered to an application board. 
-  </ul>
+  <k/ul>
 <li> <a href="http://www.frescale.com">Freescale</a>
   <ul>
     <li><a href="#SRB">1322x-SRB (Sensor Reference Board)</a> ~$540. Many different sensors, lights, and pushbuttons.
@@ -58,8 +57,7 @@ bundles. From <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp
 </ul>
 
 <h2><a href="http://www.redwirellc.com/store">Redwire</a></h2>
-
-[econotag]
+9
 <h3 id="econotag">Redwire Econotag: buy now from <a href="http://www.redwirellc.com/store/node/1">Redwire</a><br>
 
 <a href="./files/econotag-r2-top.jpg"><img src="./files/econotag-r2-top.jpg" width="25%"></a>
