@@ -10,51 +10,26 @@ Quicks links to each manufacturer's section
 
 ###[Redwire](http://www.redwirellc.com/store)
 
+ * [M12](#m12): $38. FCC approved module designed for low power and OTA reprogramming. Buck, 32kHz crystal, external bootflash included.
  * [Econotag](#econotag):  ~$55. inexpensive stand-alone dev. kit. Easy JTAG debugging. No extra programming hardware needed. Open Hardware released under CC-BY-SA.
+ * [Redbee Module](#redbee): ~$45. connector-ized module. *DISCONTINUED*
+ * [Redbee Dev](#redbee-dev): ~$55. simple development board for the Redbee Module. *DISCONTINUED*
+ * [QuahogCon 2010 Badge](#gcbadge): Econotag with batteries. Open Hardware released under CC-BY-SA.
+
+###[CEL](http://www.cel.com/)
+ 
+ * [FreeStar Pro](#freestar): ~$35. FCC approved module. Has PA. Needs to be soldered to an application board.
+
+###[Freescale](http://www.frescale.com)
 
 
-<li> <a href="#module">Redbee Module</a>: ~$45. connector-ized module. 
-    <li> <a href="#dev">Redbee Dev</a>: ~$55. simple development board for the Redbee Module.
-    <li> <a href="#qcbadge">QuahogCon 2010 Badge</a>: Econotag with batteries. Precursor to the EconoMOTE. Open Hardware released under CC-BY-SA.
-  </ul>
-<li> <a href="http://www.cel.com/">CEL</a>
-  <ul>
-    <li> <a href="#freestar">FreeStar Pro</a>: ~$27. inexpensive FCC approved module. Has PA. Needs to be soldered to an application board. 
-  <k/ul>
-<li> <a href="http://www.frescale.com">Freescale</a>
-  <ul>
-    <li><a href="#SRB">1322x-SRB (Sensor Reference Board)</a> ~$540. Many different sensors, lights, and pushbuttons.
-    <li><a href="#NCB">1322x-NCB (Network Coordinator Board)</a> ~-$160. (yes, negative, see below) Sensor Reference Board with Graphic LCD.
-    <li><a href="#LPN">1322x-LPN (Low Power Node)</a> ~$120. Sensor board but without the sensor --- and trimmed down a bit.
-    <li><a href="#USB">1322x-USB (USB dongle and 802.15.4/ZigBee packet sniffer)</a> ~$80. Bare bones MC13224v and FT232 UART in a small case. 
-  </ul>
-<li> <a href="http://www.nivis.com/">Nivis</a>
-  <ul>
-    <li> <a href="#nivis">VersaNode</a>: price unknown. FCC approved module. Has PA. Needs to be soldered to an application board. 
-  </ul>
-</ul>
+ * [1322x-SRB](#SRB) (Sensor Reference Board): ~$540. Many different sensors, lights, and pushbuttons.
+ * [1322x-NCB](#NCB) (Network Coordinator Board): ~-$160. (yes, negative, see below) Sensor Reference Board with Graphic LCD.
+ * [1322x-LPN](#LPN) (Low Power Node): ~$120. Sensor board but without the sensor --- and trimmed down a bit.
+ * [1322x-USB](#USB) (USB dongle and 802.15.4/ZigBee packet sniffer): ~$80. Bare bones MC13224v and FT232 UART in a small case. 
 
-<h3>What's up with those Freescale prices?</h3>
-
-<p>Freescale only sells the USB board individually, the rest are
-available in
-bundles. From <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1">http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1</a>:
-	
-<ul>
-  <li>1322XEVK&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp: 4S + 3N + 2L +  U = $2000
-  <li>1322XNSK-DBG:  S +  N +  L +  U = $ 580
-  <li>1322XDSK-DBG:  S +  N           = $ 380
-  <li>1322XUSB&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp:                 U = $  80
- </ul>
-  
-    <p> If you solve this system on equations (4 equations and 4 unknowns), then you get:
-      
-<ul>
-  <li> S = $  540
-  <li> N = $ -160
-  <li> L = $  120
-  <li> U = $   80
-</ul>
+###[Nivis](http://www.nivis.com/)
+ * [VersaNode](#nivis): : price unknown. FCC approved module. Has PA. Needs to be soldered to an application board. 
 
 <h2><a href="http://www.redwirellc.com/store">Redwire</a></h2>
 9
@@ -278,6 +253,28 @@ from <a href="http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=Z
   <p>See the <a href="http://www.cel.com/static.do?command=ZigBeeNewProd&group=5">Freestar Pro</a> product page for full documentaion.
 
 <h2>Freescale</h2>
+
+<h3>What's up with those Freescale prices?</h3>
+
+<p>Freescale only sells the USB board individually, the rest are
+available in
+bundles. From <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1">http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1</a>:
+	
+<ul>
+  <li>1322XEVK&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp: 4S + 3N + 2L +  U = $2000
+  <li>1322XNSK-DBG:  S +  N +  L +  U = $ 580
+  <li>1322XDSK-DBG:  S +  N           = $ 380
+  <li>1322XUSB&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp:                 U = $  80
+ </ul>
+  
+    <p> If you solve this system on equations (4 equations and 4 unknowns), then you get:
+      
+<ul>
+  <li> S = $  540
+  <li> N = $ -160
+  <li> L = $  120
+  <li> U = $   80
+</ul>
 
 <h3 id="SRB">Freescale Sensor Reference Board: buy now from <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false">Freescale</a></h3>
 
@@ -511,39 +508,3 @@ optionally coin-cell (pads for CR2450 or CR2477 provided)
 <h4>Documentation:</h4>
 <p><a href="http://www.nivis.com/industrial_sensor_networks/VersaNode.php">VersaNode</a> datasheet
 
-<div class="footer">
-	<span class="menu">
-		This page is maintained by Mariano Alvira. Please email me
-		at <a href="mailto:mar@devl.org">mar@devl.org</a>
-		with patches, suggestions and comments.
-	</span>
-</div>
-
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script>
-<script type="text/javascript">
-try {
-var pageTracker = _gat._getTracker("UA-9770084-1");
-pageTracker._trackPageview();
-} catch(err) {}</script>
-</body>
-</html>
-
-<!--  LocalWords:  FAQ Wiki OE's Gitweb tests's USB RGB Freescale MC toolchain
- -->
-<!--  LocalWords:  Openembedded mc oe bootloader pl QEMU qemu NVM uart loopback
- -->
-<!--  LocalWords:  rftest rx tx onboard Redwire freescale pinouts GPLv Alvira
- -->
-<!--  LocalWords:  Petr Baudis Fonseca ELinks Freaklabs org zigbee rom init ft
- -->
-<!--  LocalWords:  NVMSetSVar Freescale's Gadgetworks com jeffw FreeRTOS glibc
- -->
-<!--  LocalWords:  OpenOCD interworking linux gcc fno ffixed msoft mcpu tdmi fb
- -->
-<!--  LocalWords:  mthumb interwork armv mcallee mtune src lds contiki cpu bb
- -->
-<!--  LocalWords:  TestTool GPIO nvm romimg bps hardcoded IP Quicks Econotag
- -->
