@@ -70,14 +70,15 @@ and JP16).
 * [Open Hardware Econotag CAD files --- CC-BY-SA](./files/econotag-r2-release.zip)
 * [Shorting JP15 and JP16 to erase the EconoTAG](./files/econotag-r2-erase.jpg)
 
-<h3 id="module">Redbee Module: buy now from <a href="http://redwirellc.com/store/index.php?route=product/product&product_id=53">Redwire</a>, <a href="http://shop.oflabs.com/">OFLabs</a></h3>
+<div id="econotag"></div>
+###Redbee Module
+_DISCONTINUED_
 
-<a href="./files/redbee-top.jpg"><img src="./files/redbee-top.jpg" width="10%"></a>
-<a href="./files/redbee-bot.jpg"><img src="./files/redbee-bot.jpg" width="10%"></a>
-<a href="./files/redbee-bot-angle.jpg"><img src="./files/redbee-bot-angle.jpg" width="10%"></a>
+![redbee top](./files/redbee-top.jpg)
+![redbee bot](./files/redbee-bot.jpg)
+![redbee angle](./files/redbee-bot-angle.jpg)
 
-<h4> Important MC13224 details: </h4>
-<ul>
+####MC13224 details:
 
 <li><b>Power:</b> VBAT available on underside connector.
 
