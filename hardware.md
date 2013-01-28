@@ -35,12 +35,10 @@ Quicks links to each manufacturer's section
 ------------------------------------------
 
 <div id="econotag"></div>
-###[Redwire Econotag](http://www.redwirellc.com/store/node/1)
+###[Econotag](http://www.redwirellc.com/store/node/1)
 
-!(./files/econotag-r2-top.jpg)
-<a href="./files/econotag-r2-top.jpg"><img src="" width="25%"></a>
-
-!(./files/econotag-r2-bottom.jpg)
+![econotag top](./files/econotag-r2-top.jpg)
+![econotag bottom](./files/econotag-r2-bottom.jpg)
 
 ####MC13224 details: 
 
