@@ -31,60 +31,46 @@ Quicks links to each manufacturer's section
 ###[Nivis](http://www.nivis.com/)
  * [VersaNode](#nivis): : price unknown. FCC approved module. Has PA. Needs to be soldered to an application board. 
 
-<h2><a href="http://www.redwirellc.com/store">Redwire</a></h2>
-9
-<h3 id="econotag">Redwire Econotag: buy now from <a href="http://www.redwirellc.com/store/node/1">Redwire</a><br>
+[Redwire](http://www.redwirellc.com/store)
+------------------------------------------
 
-<a href="./files/econotag-r2-top.jpg"><img src="./files/econotag-r2-top.jpg" width="25%"></a>
+<div id="econotag"></div>
+###[Redwire Econotag](http://www.redwirellc.com/store/node/1)
 
-<a href="./files/econotag-r2-bottom.jpg"><img src="./files/econotag-r2-bottom.jpg" width="23%"></a>
+!(./files/econotag-r2-top.jpg)
+<a href="./files/econotag-r2-top.jpg"><img src="" width="25%"></a>
 
-<h4> Important MC13224 details: </h4>
-<ul>
+!(./files/econotag-r2-bottom.jpg)
 
-<li><b>Power:</b> USB regulated to 3v29 (short JP11 to regulate to
-3v55); up to 16V in on JP13; VBAT available on JP12.
+####MC13224 details: 
 
-<li><b>JTAG:</b>  on-board FT2232H --- interface A
-
-<li><b>NEXUS:</b> No.
-
-<li><b>UART1:</b> on-board FT2232H --- interface B
-
-<li><b>VREF2:</b> connected to FT2232H pins. Available on JP15 and
+* _Power_: USB regulated to 3v29 (short JP11 to regulate to 3v55); up
+  to 16V in on JP13; VBATT available on JP12.
+* _JTAG_: on-board FT2232H --- interface A
+* _NEXUS_: No.
+* _UART1_: on-board FT2232H --- interface B
+* _VREF2_: connected to FT2232H pins. Available on JP15 and
 JP16. Additional pads available to make VREF2 erases easy. (Short JP15
 and JP16).
+* _RESET_: Push button, FT2232H, or through-hole.
+* _Antenna_: PCB inverted-F
+* _Power Amplifier_: None.
+* _LNA_: None.
+* _32kHz_: Optional. Pads available on JP26, C9 and C10.
+* _Buck inductor_: Optional. Cut JP27 on back of board. Populate L1. Populate D2 on the back. 
+* _FCC ID_: No.
 
-<li><b>RESET:</b> Push button, FT2232H, or through-hole.
+####Other features:
 
-<li><b>Antenna:</b> PCB inverted-F
+* Red LED, Q3 on TX_ON (can be used to indicate either TX or RX)
+* Green LED, Q4 on RX_ON (can be used to indicate either TX or RX)
+* Two push buttons: S1 (between KBI0 and 4); and S2 (between KBI1 and 5)
+* Stand-alone operation: no extra programming hardware is necessary.
 
-<li><b>Power Amplifier:</b> None.
+####Documentation:
 
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Optional. Pads available on JP26, C9 and C10.
-
-<li><b>Buck inductor:</b> Optional. Cut JP27 on back of board. Populate L1. Populate D2 on the back. 
-
-<li><b>FCC ID:</b> No.
-
-</ul>
-
-<h4>Other features:</h4>
-<ul>
-<li> Red LED, Q3 on TX_ON (can be used to indicate either TX or RX)
-<li> Green LED, Q4 on RX_ON (can be used to indicate either TX or RX)
-<li> Two push buttons: S1 (between KBI0 and 4); and S2 (between KBI1 and 5)
-<li> Stand-alone operation: no extra programming hardware is necessary.
-</ul>
-
-<h4>Documentation:</h4>
-<ul>
-  <li><a href="./files/econotag-r2-release.zip">Open Hardware Econotag CAD files --- CC-BY-SA</a> 
-  <li><a href="./files/econotag-r2-erase.jpg">Shorting JP15 and JP16 to erase the EconoTAG</a>
-</ul>
-</ul>
+* [Open Hardware Econotag CAD files --- CC-BY-SA](./files/econotag-r2-release.zip)
+* [Shorting JP15 and JP16 to erase the EconoTAG](./files/econotag-r2-erase.jpg)
 
 <h3 id="module">Redbee Module: buy now from <a href="http://redwirellc.com/store/index.php?route=product/product&product_id=53">Redwire</a>, <a href="http://shop.oflabs.com/">OFLabs</a></h3>
 
