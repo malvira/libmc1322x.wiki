@@ -42,21 +42,21 @@ Quicks links to each manufacturer's section
 
 ####MC13224 details: 
 
-* _Power_: USB regulated to 3v29 (short JP11 to regulate to 3v55); up
+- **Power**: USB regulated to 3v29 (short JP11 to regulate to 3v55); up
   to 16V in on JP13; VBATT available on JP12.
-* _JTAG_: on-board FT2232H --- interface A
-* _NEXUS_: No.
-* _UART1_: on-board FT2232H --- interface B
-* _VREF2_: connected to FT2232H pins. Available on JP15 and
+- **JTAG**: on-board FT2232H --- interface A
+- **NEXUS**: No.
+- **UART1**: on-board FT2232H --- interface B
+- **VREF2**: connected to FT2232H pins. Available on JP15 and
 JP16. Additional pads available to make VREF2 erases easy. (Short JP15
 and JP16).
-* _RESET_: Push button, FT2232H, or through-hole.
-* _Antenna_: PCB inverted-F
-* _Power Amplifier_: None.
-* _LNA_: None.
-* _32kHz_: Optional. Pads available on JP26, C9 and C10.
-* _Buck inductor_: Optional. Cut JP27 on back of board. Populate L1. Populate D2 on the back. 
-* _FCC ID_: No.
+- **RESET**: Push button, FT2232H, or through-hole.
+- **Antenna**: PCB inverted-F
+- **Power Amplifier**: None.
+- **LNA**: None.
+- **32kHz**: Optional. Pads available on JP26, C9 and C10.
+- **Buck inductor**: Optional. Cut JP27 on back of board. Populate L1. Populate D2 on the back. 
+- **FCC ID**: No.
 
 ####Other features:
 
@@ -80,23 +80,18 @@ _DISCONTINUED_
 
 ####MC13224 details:
 
-* _Power_ VBAT available on underside connector.
-* _JTAG_ JTAG pads available on JP2.
-* _NEXUS_ No.
-* _UART1_ available on underside connector.
-* _VREF2_ Can be toggled via DIP switch S2
-* _RESET_ Push button, JTAG pads, or underside connector.
-* _Antenna_ PCB inverted-F
-
-**Power Amplifier:** None.
-
-**LNA:** None.
-
-**32kHz:** Yes.
-
-**Buck inductor:** Optional. Remove R5. Populate L1 on underside.
-
-**FCC ID:** No.
+- **Power**: VBAT available on underside connector.
+- **JTAG** JTAG pads available on JP2.
+- **NEXUS** No.
+- **UART1** available on underside connector.
+- **VREF2** Can be toggled via DIP switch S2
+- **RESET** Push button, JTAG pads, or underside connector.
+- **Antenna** PCB inverted-F
+- **Power Amplifier:** None.
+- **LNA:** None.
+- **32kHz:** Yes.
+- **Buck inductor:** Optional. Remove R5. Populate L1 on underside.
+- **FCC ID:** No.
 
 #### Other features:
 
