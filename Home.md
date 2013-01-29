@@ -27,9 +27,9 @@ Guides and Documentation
  * [[Sniffing with Wireshark|wireshark]]: two ways to use wireshark with the mc13224v.
  * [[HOWTO setup a Contiki RPL network of econotags|rpl-tutorial]]: set up your Contiki RPL 6LowPAN of econotags 
  * [[HOWTO REST/CoAP|rest-tutorial]]: try out the Contiki COAP application layer 
- * [Early revision MC13224v datasheet](./files/MC1322xRM-r0.pdf): contains documentation that isn't present in later revisions.
- * [QuahogCon 2010 slides](./files/qc-2010.pdf): good overview of the MC1322x project and how to use the hardware.
- * [Boston Security Meetup slides](./files/bsm-2010.pdf): another talk about the  MC1322x project.
+ * [Early revision MC13224v datasheet](./wiki/files/MC1322xRM-r0.pdf): contains documentation that isn't present in later revisions.
+ * [QuahogCon 2010 slides](./wiki/files/qc-2010.pdf): good overview of the MC1322x project and how to use the hardware.
+ * [Boston Security Meetup slides](./wiki/files/bsm-2010.pdf): another talk about the  MC1322x project.
 
 Projects
 --------
