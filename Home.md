@@ -44,7 +44,7 @@ Software Packages
 
 The project currently contains the software packages described below:
 
-[[libmc1322x|./libmc1322x.html]]: Simple build system, library, and
+[[libmc1322x|https://github.com/malvira/libmc1322x]]: Simple build system, library, and
 test programs for mc13224v based hardware. Easy to include into your
 own projects as a submodule to build stand-alone programs.
 
