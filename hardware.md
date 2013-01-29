@@ -14,7 +14,7 @@ Quicks links to each manufacturer's section
  * [Econotag](#econotag):  ~$55. inexpensive stand-alone dev. kit. Easy JTAG debugging. No extra programming hardware needed. Open Hardware released under CC-BY-SA.
  * [Redbee Module](#redbee): ~$45. connector-ized module. *DISCONTINUED*
  * [Redbee Dev](#redbee-dev): ~$55. simple development board for the Redbee Module. *DISCONTINUED*
- * [QuahogCon 2010 Badge](#gcbadge): Econotag with batteries. Open Hardware released under CC-BY-SA.
+ * [QuahogCon 2010 Badge](#qcbadge): Econotag with batteries. Open Hardware released under CC-BY-SA.
 
 ###[CEL](http://www.cel.com/)
  
@@ -70,7 +70,7 @@ and JP16).
 * [Open Hardware Econotag CAD files --- CC-BY-SA](./files/econotag-r2-release.zip)
 * [Shorting JP15 and JP16 to erase the EconoTAG](./files/econotag-r2-erase.jpg)
 
-<div id="econotag"></div>
+<div id="redbee"></div>
 ###Redbee Module
 _DISCONTINUED_
 
@@ -103,7 +103,8 @@ _DISCONTINUED_
 -   [Redbee Module Schematic](./doc/redbee-module/redbee-module-r3.pdf)
 -   [Redbee Module BOM](./doc/redbee-module/redbee-module-bom.csv)
 
-### Redbee DEV: buy now from [Redwire](http://redwirellc.com/store/index.php?route=product/product&product_id=52)
+<div id="redbee-dev"></div>
+### Redbee DEV _DISCONTINUED_
 
 [![](./files/dev-thumb.jpg)](./files/dev.jpg)
 
@@ -126,6 +127,7 @@ _DISCONTINUED_
 -   [Redbee Dev. Schematic](./doc/redbee-dev/redbee-dev-r3.pdf)
 -   [Redbee Dev. BOM](./doc/redbee-dev/dev-bom.csv)
 
+<div id="qcbadge"></div>
 ### [QuahogCon 2010 Badge:](http://www.quahogcon.com)
 
 [![](./files/quahogcon-badge-r1-thumb.jpg)](./files/quahogcon-badge-r1.jpg)
@@ -168,6 +170,7 @@ _DISCONTINUED_
 [CEL](http://www.cel.com/)
 --------------------------
 
+<div id="freestar"></div>
 ### CEL Freestar PRO: buy now from [Digikey](http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=ZFSM-201-1-ND) or [Mouser](http://mouser.com/Search/Refine.aspx?Keyword=freestar+pro)
 
 [![](./files/FreeStar_Pro_Module-thumb.jpg)](./files/FreeStar_Pro_Module.jpg)
@@ -252,6 +255,7 @@ you get:
 [Freescale Reference
 Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
 
+<div id="NCB"></div>
 ### Freescale Network Coordinator Board: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
 [![](./files/freescale-nrb-thumb.jpg)](./files/freescale-nrb.jpg)
@@ -289,6 +293,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 [Freescale Reference
 Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
 
+<div id="LPN"></div>
 ### Freescale Low Power Node: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
 [![](./files/freescale-lpn-thumb.jpg)](./files/freescale-lpn.jpg)
@@ -323,6 +328,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 [Freescale Reference
 Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
 
+<div id="USB"></div>
 ### Freescale USB stick: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
 [![](./files/freescale-usb-thumb.jpg)](./files/freescale-usb.jpg)
@@ -357,6 +363,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 [Nivis](http://www.nivis.com/)
 ------------------------------
 
+<div id="nivis"></div>
 ### Nivis VersaNode: [![](./files/nivis-thumb.jpg)](./files/nivis.jpg)
 
 #### Important MC13224 details:
