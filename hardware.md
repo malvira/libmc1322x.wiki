@@ -80,416 +80,306 @@ _DISCONTINUED_
 
 ####MC13224 details:
 
-<li><b>Power:</b> VBAT available on underside connector.
+* _Power_ VBAT available on underside connector.
+* _JTAG_ JTAG pads available on JP2.
+* _NEXUS_ No.
+* _UART1_ available on underside connector.
+* _VREF2_ Can be toggled via DIP switch S2
+* _RESET_ Push button, JTAG pads, or underside connector.
+* _Antenna_ PCB inverted-F
 
-<li><b>JTAG:</b> JTAG pads available on JP2.
+**Power Amplifier:** None.
 
-<li><b>NEXUS:</b> No.
+**LNA:** None.
 
-<li><b>UART1:</b> available on underside connector.
+**32kHz:** Yes.
 
-<li><b>VREF2:</b> Can be toggled via DIP switch S2
+**Buck inductor:** Optional. Remove R5. Populate L1 on underside.
 
-<li><b>RESET:</b> Push button, JTAG pads, or underside connector.
+**FCC ID:** No.
 
-<li><b>Antenna:</b> PCB inverted-F
+#### Other features:
 
-<li><b>Power Amplifier:</b> None.
+-   Red LED, Q2 on TX\_ON (can be used to indicate either TX or RX)
+-   Module with connector.
 
-<li><b>LNA:</b> None.
+#### Documentation:
 
-<li><b>32kHz:</b> Yes.
+-   [Redbee Module Schematic](./doc/redbee-module/redbee-module-r3.pdf)
+-   [Redbee Module BOM](./doc/redbee-module/redbee-module-bom.csv)
 
-<li><b>Buck inductor:</b> Optional. Remove R5. Populate L1 on underside. 
+### Redbee DEV: buy now from [Redwire](http://redwirellc.com/store/index.php?route=product/product&product_id=52)
 
-<li><b>FCC ID:</b> No.
+[![](./files/dev.jpg)](./files/dev.jpg)
 
-</ul>
+#### Other features:
 
-<h4>Other features:</h4>
-<ul>
-<li> Red LED, Q2 on TX_ON (can be used to indicate either TX or RX)
-<li> Module with connector.
-</ul>
+-   Accepts Redbee Module.
+-   Powers module from USB.
+-   FT232 connects to UART1.
+-   RGB LED Q2
+-   Five push buttons: short to GND.
+-   AT45 serial dataflash
+-   Potentiometer
+-   1v8 reference
+-   Temperature sensor
+-   2kHz Buzzer
+-   50-pin breakout
 
-<h4>Documentation:</h4>
-<ul>
-  <li><a href="./doc/redbee-module/redbee-module-r3.pdf"> Redbee Module Schematic</a> 
-  <li><a href="./doc/redbee-module/redbee-module-bom.csv">Redbee Module BOM</a>
-</ul>
+#### Documentation:
 
+-   [Redbee Dev. Schematic](./doc/redbee-dev/redbee-dev-r3.pdf)
+-   [Redbee Dev. BOM](./doc/redbee-dev/dev-bom.csv)
 
-<h3 id="dev">Redbee DEV: buy now from <a href="http://redwirellc.com/store/index.php?route=product/product&product_id=52">Redwire</a></h3>
+### [QuahogCon 2010 Badge:](http://www.quahogcon.com)
 
-<a href="./files/dev.jpg"><img src="./files/dev.jpg" width="25%"></a>
+[![](./files/quahogcon-badge-r1.jpg)](./files/quahogcon-badge-r1.jpg)
 
-<h4>Other features:</h4>
-<ul>
-<li> Accepts Redbee Module.
-<li> Powers module from USB.
-<li> FT232 connects to UART1.
-<li> RGB LED Q2
-<li> Five push buttons: short to GND. 
-<li> AT45 serial dataflash
-<li> Potentiometer
-<li> 1v8 reference
-<li> Temperature sensor
-<li> 2kHz Buzzer
-<li> 50-pin breakout
-</ul>
+#### Important MC13224 details:
 
-<h4>Documentation:</h4>
-<ul>
-  <li><a href="./doc/redbee-dev/redbee-dev-r3.pdf">Redbee Dev. Schematic</a> 
-  <li><a href="./doc/redbee-dev/dev-bom.csv">Redbee Dev. BOM</a>
-</ul>
+-   **Power:** USB regulated to 3v29 (short JP11 to regulate to 3v55);
+    up to 16V in on JP13; VBAT available on JP12; 2xAAA battery holders
+    connected in series to VBAT.
+-   **JTAG:** on-board FT2232H --- interface A
+-   **NEXUS:** No.
+-   **UART1:** on-board FT2232H --- interface B
+-   **VREF2:** connected to FT2232H pins. Available on JP15 and JP16.
+    Additional pads available to make VREF2 erases easy. (Short JP15 and
+    JP16).
+-   **RESET:** Push button, FT2232H, or through-hole.
+-   **Antenna:** PCB inverted-F
+-   **Power Amplifier:** None.
+-   **LNA:** None.
+-   **32kHz:** Optional. Pads available on JP26, C9 and C10.
+-   **Buck inductor:** Optional. Cut JP27 on back of board. Populate L1.
+    Populate D2 on the back.
+-   **FCC ID:** No.
 
-<h3 id="qcbadge"><a href="http://www.quahogcon.com">QuahogCon 2010 Badge:</a></h3>
+#### Other features:
 
-<a href="./files/quahogcon-badge-r1.jpg"><img src="./files/quahogcon-badge-r1.jpg" width="25%"></a>
+-   Red LED, Q3 on TX\_ON (can be used to indicate either TX or RX)
+-   Green LED, Q4 on RX\_ON (can be used to indicate either TX or RX)
+-   5x Red LEDs on bottom left corner
+-   Red, Yellow and Green LEDs on bottom right.
+-   Two push buttons: S1 (between KBI0 and 4); and S2 (between KBI1 and
+    5)
+-   Stand-alone operation: no extra programming hardware is necessary.
 
-<h4> Important MC13224 details: </h4>
-<ul>
+#### Documentation:
 
-<li><b>Power:</b> USB regulated to 3v29 (short JP11 to regulate to
-3v55); up to 16V in on JP13; VBAT available on JP12; 2xAAA battery
-holders connected in series to VBAT.
+-   [Doc package](./files/qc-badge-r2-distrib.zip) --- schematic,
+    gerber, and BOM released under CC-BY-SA.
 
-<li><b>JTAG:</b>  on-board FT2232H --- interface A
+[CEL](http://www.cel.com/)
+--------------------------
 
-<li><b>NEXUS:</b> No.
+### CEL Freestar PRO: buy now from [Digikey](http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=ZFSM-201-1-ND) or [Mouser](http://mouser.com/Search/Refine.aspx?Keyword=freestar+pro)
+
+[![](./files/FreeStar_Pro_Module.jpg)](./files/FreeStar_Pro_Module.jpg)
 
-<li><b>UART1:</b> on-board FT2232H --- interface B
+#### Important MC13224 details:
 
-<li><b>VREF2:</b> connected to FT2232H pins. Available on JP15 and
-JP16. Additional pads available to make VREF2 erases easy. (Short JP15
-and JP16).
-
-<li><b>RESET:</b> Push button, FT2232H, or through-hole.
-
-<li><b>Antenna:</b> PCB inverted-F
-
-<li><b>Power Amplifier:</b> None.
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Optional. Pads available on JP26, C9 and C10.
-
-<li><b>Buck inductor:</b> Optional. Cut JP27 on back of board. Populate L1. Populate D2 on the back. 
-
-<li><b>FCC ID:</b> No.
-
-</ul>
-
-<h4>Other features:</h4>
-<ul>
-<li> Red LED, Q3 on TX_ON (can be used to indicate either TX or RX)
-<li> Green LED, Q4 on RX_ON (can be used to indicate either TX or RX)
-<li> 5x Red LEDs on bottom left corner
-<li> Red, Yellow and Green LEDs on bottom right.
-<li> Two push buttons: S1 (between KBI0 and 4); and S2 (between KBI1 and 5)
-<li> Stand-alone operation: no extra programming hardware is necessary.
-</ul>
-
-<h4>Documentation:</h4>
-<ul>
-  <li><a href="./files/qc-badge-r2-distrib.zip">Doc package</a> --- schematic, gerber, and BOM released under CC-BY-SA. 
-</ul>
-</ul>
-
-<h2><a href="http://www.cel.com/">CEL</a></h2>
-
-<h3 id="freestar">CEL Freestar PRO: buy now
-from <a href="http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=ZFSM-201-1-ND">Digikey</a> or 
-<a href="http://mouser.com/Search/Refine.aspx?Keyword=freestar+pro">Mouser</a></h3>
-
-<a href="./files/FreeStar_Pro_Module.jpg"><img src="./files/FreeStar_Pro_Module.jpg" width="25%"></a>
-
-<h4> Important MC13224 details: </h4>
-<ul>
-
-<li><b>Power:</b> VBAT pin
-
-<li><b>JTAG:</b>  pads available.
-
-<li><b>NEXUS:</b> No.
-
-<li><b>UART1:</b> pads available.
-
-<li><b>VREF2:</b> pads available.
-
-<li><b>RESET:</b> pad available.
-
-<li><b>Antenna:</b> PCB inverted-F (ZFSM-201-1) or MMCX connector (ZFSM-201-1C)
-
-<li><b>Power Amplifier:</b> Yes. +20dBm max. (193mA)
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Yes.
-
-<li><b>Buck inductor:</b> pads available.
-
-<li><b>FCC ID:</b> Yes.
-
-</ul>
-
-<h4>Documentation:</h4>
-  <p>See the <a href="http://www.cel.com/static.do?command=ZigBeeNewProd&group=5">Freestar Pro</a> product page for full documentaion.
-
-<h2>Freescale</h2>
-
-<h3>What's up with those Freescale prices?</h3>
-
-<p>Freescale only sells the USB board individually, the rest are
-available in
-bundles. From <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1">http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1</a>:
-	
-<ul>
-  <li>1322XEVK&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp: 4S + 3N + 2L +  U = $2000
-  <li>1322XNSK-DBG:  S +  N +  L +  U = $ 580
-  <li>1322XDSK-DBG:  S +  N           = $ 380
-  <li>1322XUSB&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp:                 U = $  80
- </ul>
-  
-    <p> If you solve this system on equations (4 equations and 4 unknowns), then you get:
-      
-<ul>
-  <li> S = $  540
-  <li> N = $ -160
-  <li> L = $  120
-  <li> U = $   80
-</ul>
-
-<h3 id="SRB">Freescale Sensor Reference Board: buy now from <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false">Freescale</a></h3>
-
-<a href="./files/freescale-SRB.jpg"><img src="./files/freescale-SRB.jpg" width="25%"></a>
-
-<h4> Important MC13224 details: </h4>
-<ul>
-
-<li><b>Power:</b> USB or DC Jack (12V Max) or 2x AA batteries
-
-<li><b>JTAG:</b>  20-pin 0.1'' header
-
-<li><b>NEXUS:</b> No.
-
-<li><b>UART1:</b> FT232.
-
-<li><b>VREF2:</b> Toggle with Jumpers.
-
-<li><b>RESET:</b> JTAG and push button.
-
-<li><b>Antenna:</b> PCB inverted-F
-
-<li><b>Power Amplifier:</b> None.
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Optional.
-
-<li><b>Buck inductor:</b> No.
-
-<li><b>FCC ID:</b> No.
-
-</ul>
-
-<h4>Other features:</h4>
-<ul>
-<li>Audio: input and output
-<li>Pressure sensor
-<li>Temp. Sensor
-<li>3 axis accelerometer
-<li>Joysick
-<li>Power LED
-<li>4 push buttons
-<li>4 GPIO LEDs.
-<li>On/Off switch
-</ul>
-
-<h4>Documentation:</h4>
-  <p>
-  <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab">Freescale Reference Manuals </a>
-
-<h3 id="NCB">Freescale Network Coordinator Board: buy now from <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false">Freescale</a></h3>
-
-<a href="./files/freescale-nrb.jpg"><img src="./files/freescale-nrb.jpg" width="25%"></a>
-
-<h4> Important MC13224 details: </h4>
-<ul>
-
-<li><b>Power:</b> USB or DC Jack (12V Max) or 2x AA batteries
-
-<li><b>JTAG:</b>  20-pin 0.1'' header
-
-<li><b>NEXUS:</b> Yes.
-
-<li><b>UART1:</b> FT232.
-
-<li><b>VREF2:</b> Toggle with Jumpers.
-
-<li><b>RESET:</b> JTAG and push button.
-
-<li><b>Antenna:</b> External SMA antenna or PCB inverted-F
-
-<li><b>Power Amplifier:</b> None.
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Optional.
-
-<li><b>Buck inductor:</b> No.
-
-<li><b>FCC ID:</b> No.
-
-</ul>
-
-<h4>Other features:</h4>
-<ul>
-<li>128x64 LCD with LED backlight 
-<li>Audio: input and output
-<li>Pressure sensor
-<li>Temp. Sensor
-<li>3 axis accelerometer
-<li>Joysick
-<li>Power LED
-<li>4 push buttons
-<li>4 GPIO LEDs.
-<li>On/Off switch
-</ul>
-
-<h4>Documentation:</h4>
-  <p>
-  <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab">Freescale Reference Manuals </a>
-
-<h3 id="LPN">Freescale Low Power Node: buy now from <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false">Freescale</a></h3>
-
-<a href="./files/freescale-lpn.jpg"><img src="./files/freescale-lpn.jpg" width="25%"></a>
-
-<h4> Important MC13224 details: </h4>
-<ul>
-
-<li><b>Power:</b> DC Jack (12V Max), or 2x AAA batteries, or
-optionally coin-cell (pads for CR2450 or CR2477 provided)
-
-<li><b>JTAG:</b>  20-pin 0.1'' header
-
-<li><b>NEXUS:</b> No.
-
-<li><b>UART1:</b> On pin header.
-
-<li><b>VREF2:</b> Toggle with Jumpers.
-
-<li><b>RESET:</b> JTAG and push button.
-
-<li><b>Antenna:</b> PCB inverted-F.
-
-<li><b>Power Amplifier:</b> None.
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Yes.
-
-<li><b>Buck inductor:</b> Optional. 
-
-<li><b>FCC ID:</b> No.
-
-</ul>
-
-<h4>Other features:</h4>
-<ul>
-<li>PFET to switch off peripherals
-<li>1v5 voltage reference
-<li>Power LED
-<li>2 push buttons
-<li>2 GPIO LEDs.
-<li>On/Off Switch
-</ul>
-
-<h4>Documentation:</h4>
-  <p>
-  <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab">Freescale Reference Manuals </a>
-
-<h3 id="USB">Freescale USB stick: buy now from <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false">Freescale</a></h3>
-
-<a href="./files/freescale-usb.jpg"><img src="./files/freescale-usb.jpg" width="25%"></a>
-
-<h4> Important MC13224 details: </h4>
-<ul>
-
-<li><b>Power:</b> USB
-
-<li><b>JTAG:</b>  pads for 20-pin 0.1'' header (you have to remove the PCB from the casing)
-
-<li><b>NEXUS:</b> No.
-
-<li><b>UART1:</b> FT232.
-
-<li><b>VREF2:</b> Pads for jumpers.
-
-<li><b>RESET:</b> JTAG and push button.
-
-<li><b>Antenna:</b> SMD ceramic.
-
-<li><b>Power Amplifier:</b> None.
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> No.
-
-<li><b>Buck inductor:</b> No.
-
-<li><b>FCC ID:</b> No.
-
-</ul>
-
-<h4>Other features:</h4>
-<ul>
-<li>Power LED
-<li>2 push buttons
-<li>1 GPIO LEDs.
-</ul>
-
-<h4>Documentation:</h4>
-  <p>
-  <a href="http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab">Freescale Reference Manuals </a>
-
-
-<h2><a href="http://www.nivis.com/">Nivis</a></h2>
-
-<h3 id="nivis">Nivis VersaNode: 
-
-<a href="./files/nivis.jpg"><img src="./files/nivis.jpg" width="20%"></a>
-
-<h4> Important MC13224 details: </h4>
-<ul>
-
-<li><b>Power:</b> VBAT pin
-
-<li><b>JTAG:</b>  pads available.
-
-<li><b>NEXUS:</b> No.
-
-<li><b>UART1:</b> pads available.
-
-<li><b>VREF2:</b> pads available. 
-
-<li><b>RESET:</b> pad available.
-
-<li><b>Antenna:</b> MMCX connector
-
-<li><b>Power Amplifier:</b> Yes. +12dBm max. (57mA)
-
-<li><b>LNA:</b> None.
-
-<li><b>32kHz:</b> Yes.
-
-<li><b>Buck inductor:</b> No.
-
-<li><b>FCC ID:</b> Yes.
-
-</ul>
-
-<h4>Documentation:</h4>
-<p><a href="http://www.nivis.com/industrial_sensor_networks/VersaNode.php">VersaNode</a> datasheet
-
+-   **Power:** VBAT pin
+-   **JTAG:** pads available.
+-   **NEXUS:** No.
+-   **UART1:** pads available.
+-   **VREF2:** pads available.
+-   **RESET:** pad available.
+-   **Antenna:** PCB inverted-F (ZFSM-201-1) or MMCX connector
+    (ZFSM-201-1C)
+-   **Power Amplifier:** Yes. +20dBm max. (193mA)
+-   **LNA:** None.
+-   **32kHz:** Yes.
+-   **Buck inductor:** pads available.
+-   **FCC ID:** Yes.
+
+#### Documentation:
+
+See the [Freestar
+Pro](http://www.cel.com/static.do?command=ZigBeeNewProd&group=5) product
+page for full documentaion.
+
+Freescale
+---------
+
+### What's up with those Freescale prices?
+
+Freescale only sells the USB board individually, the rest are available
+in bundles. From
+[http://www.freescale.com/webapp/sps/site/prod\_summary.jsp?code=1322x\_Dev\_Kits&fsrch=1](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fsrch=1):
+
+-   1322XEVK         &nbsp: 4S + 3N + 2L + U = \$2000
+-   1322XNSK-DBG: S + N + L + U = \$ 580
+-   1322XDSK-DBG: S + N = \$ 380
+-   1322XUSB         &nbsp: U = \$ 80
+
+If you solve this system on equations (4 equations and 4 unknowns), then
+you get:
+
+-   S = \$ 540
+-   N = \$ -160
+-   L = \$ 120
+-   U = \$ 80
+
+### Freescale Sensor Reference Board: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
+
+[![](./files/freescale-SRB.jpg)](./files/freescale-SRB.jpg)
+
+#### Important MC13224 details:
+
+-   **Power:** USB or DC Jack (12V Max) or 2x AA batteries
+-   **JTAG:** 20-pin 0.1'' header
+-   **NEXUS:** No.
+-   **UART1:** FT232.
+-   **VREF2:** Toggle with Jumpers.
+-   **RESET:** JTAG and push button.
+-   **Antenna:** PCB inverted-F
+-   **Power Amplifier:** None.
+-   **LNA:** None.
+-   **32kHz:** Optional.
+-   **Buck inductor:** No.
+-   **FCC ID:** No.
+
+#### Other features:
+
+-   Audio: input and output
+-   Pressure sensor
+-   Temp. Sensor
+-   3 axis accelerometer
+-   Joysick
+-   Power LED
+-   4 push buttons
+-   4 GPIO LEDs.
+-   On/Off switch
+
+#### Documentation:
+
+[Freescale Reference
+Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
+
+### Freescale Network Coordinator Board: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
+
+[![](./files/freescale-nrb.jpg)](./files/freescale-nrb.jpg)
+
+#### Important MC13224 details:
+
+-   **Power:** USB or DC Jack (12V Max) or 2x AA batteries
+-   **JTAG:** 20-pin 0.1'' header
+-   **NEXUS:** Yes.
+-   **UART1:** FT232.
+-   **VREF2:** Toggle with Jumpers.
+-   **RESET:** JTAG and push button.
+-   **Antenna:** External SMA antenna or PCB inverted-F
+-   **Power Amplifier:** None.
+-   **LNA:** None.
+-   **32kHz:** Optional.
+-   **Buck inductor:** No.
+-   **FCC ID:** No.
+
+#### Other features:
+
+-   128x64 LCD with LED backlight
+-   Audio: input and output
+-   Pressure sensor
+-   Temp. Sensor
+-   3 axis accelerometer
+-   Joysick
+-   Power LED
+-   4 push buttons
+-   4 GPIO LEDs.
+-   On/Off switch
+
+#### Documentation:
+
+[Freescale Reference
+Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
+
+### Freescale Low Power Node: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
+
+[![](./files/freescale-lpn.jpg)](./files/freescale-lpn.jpg)
+
+#### Important MC13224 details:
+
+-   **Power:** DC Jack (12V Max), or 2x AAA batteries, or optionally
+    coin-cell (pads for CR2450 or CR2477 provided)
+-   **JTAG:** 20-pin 0.1'' header
+-   **NEXUS:** No.
+-   **UART1:** On pin header.
+-   **VREF2:** Toggle with Jumpers.
+-   **RESET:** JTAG and push button.
+-   **Antenna:** PCB inverted-F.
+-   **Power Amplifier:** None.
+-   **LNA:** None.
+-   **32kHz:** Yes.
+-   **Buck inductor:** Optional.
+-   **FCC ID:** No.
+
+#### Other features:
+
+-   PFET to switch off peripherals
+-   1v5 voltage reference
+-   Power LED
+-   2 push buttons
+-   2 GPIO LEDs.
+-   On/Off Switch
+
+#### Documentation:
+
+[Freescale Reference
+Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
+
+### Freescale USB stick: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
+
+[![](./files/freescale-usb.jpg)](./files/freescale-usb.jpg)
+
+#### Important MC13224 details:
+
+-   **Power:** USB
+-   **JTAG:** pads for 20-pin 0.1'' header (you have to remove the PCB
+    from the casing)
+-   **NEXUS:** No.
+-   **UART1:** FT232.
+-   **VREF2:** Pads for jumpers.
+-   **RESET:** JTAG and push button.
+-   **Antenna:** SMD ceramic.
+-   **Power Amplifier:** None.
+-   **LNA:** None.
+-   **32kHz:** No.
+-   **Buck inductor:** No.
+-   **FCC ID:** No.
+
+#### Other features:
+
+-   Power LED
+-   2 push buttons
+-   1 GPIO LEDs.
+
+#### Documentation:
+
+[Freescale Reference
+Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&fpsp=1&tab=Documentation_Tab)
+
+[Nivis](http://www.nivis.com/)
+------------------------------
+
+### Nivis VersaNode: [![](./files/nivis.jpg)](./files/nivis.jpg)
+
+#### Important MC13224 details:
+
+-   **Power:** VBAT pin
+-   **JTAG:** pads available.
+-   **NEXUS:** No.
+-   **UART1:** pads available.
+-   **VREF2:** pads available.
+-   **RESET:** pad available.
+-   **Antenna:** MMCX connector
+-   **Power Amplifier:** Yes. +12dBm max. (57mA)
+-   **LNA:** None.
+-   **32kHz:** Yes.
+-   **Buck inductor:** No.
+-   **FCC ID:** Yes.
+
+#### Documentation:
+
+[VersaNode](http://www.nivis.com/industrial_sensor_networks/VersaNode.php)
+datasheet
