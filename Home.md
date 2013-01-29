@@ -37,7 +37,7 @@ Projects
 * [[Mobilize your econotag|https://github.com/contiki-os/contiki/wiki/Mobile-Econotag]]: Low power operation with Contiki/RPL and
 Econotags
 * [[Modify econotag with SMA connector|econotag-antenna-hack]]: hack off the PCB antenna and use an SMA connector instead: great way to test different antennas.
-* [[Using Contiki and CoAP for a Wireless Key Fob for Your Car |projects/coap-fob/coap-fob]]: Wirelessly enable your car using ipv6 and AES encryption.
+* [[Using Contiki and CoAP for a Wireless Key Fob for Your Car |projects-coap-fob]]: Wirelessly enable your car using ipv6 and AES encryption.
 
 Software Packages
 -----------------

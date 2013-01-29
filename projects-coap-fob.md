@@ -14,9 +14,9 @@ out, a Wangler is embarrassingly easy to steal. The thief used a
 screwdriver to forced the door lock and break out the ignition;
 without an ignition you can start the car with your finger.
 
-[![Ignition1](ignition1-t.jpg)](ignition1.jpg)
+[![Ignition1](./projects/coap-fob/ignition1-t.jpg)](./projects/coap-fob/ignition1.jpg)
 
-[![Ignition2](ignition2-t.jpg)](ignition2.jpg)
+[![Ignition2](./projects/coap-fob/ignition2-t.jpg)](./projects/coap-fob/ignition2.jpg)
 
 Seeing how easy is was for someone to steal my car annoyed me quite a
 bit, so I looked into the best ways to protect your vehicle. In
@@ -55,23 +55,23 @@ server), we power the
 [Econotag](http://mc1322x.devl.org/hardware.html#econotag) from it's
 external regulated input (shown in the upper left):
 
-[![Jeep](jeep-relay1-t.jpg)](jeep-relay1.jpg)
+[![Jeep](./projects/coap-fob/jeep-relay1-t.jpg)](./projects/coap-fob/jeep-relay1.jpg)
 
 this input is accepts up to 16V and provides a regulated 3v3 to the
 [Econotag](http://mc1322x.devl.org/hardware.html#econotag). This input
 is connected to the car battery through a standard automotive fuse.
 
-[![Jeep](jeep2-t.jpg)](jeep2.jpg)
+[![Jeep](./projects/coap-fob/jeep2-t.jpg)](./projects/coap-fob/jeep2.jpg)
 
 The [Econotag](http://mc1322x.devl.org/hardware.html#econotag) has
 been modified slightly to fit in a plastic project box on hand.
 
-[![Jeep](jeep-relay-corner-t.jpg)](jeep-relay-corner.jpg)
+[![Jeep](./projects/coap-fob/jeep-relay-corner-t.jpg)](./projects/coap-fob/jeep-relay-corner.jpg)
 
 The normal USB connector was removed and half of a regular USB cable
 was pigtailed into the USB connector vias on the Econotag.
 
-[![Jeep](jeep-relay-usb-t.jpg)](jeep-relay-usb.jpg)
+[![Jeep](./projects/coap-fob/jeep-relay-usb-t.jpg)](./projects/coap-fob/jeep-relay-usb.jpg)
 
 In the above picture you can also see a jumper that has been installed
 in JP4; the trace on the reverse side of this jumper has been cut with
@@ -85,7 +85,7 @@ rechargeable battery pack designed for iPod shuffles. The
 them perfectly. You can pick up IPR3s for [about $3
 online](http://eshop.macsales.com/item/CellBoost/AC10371A/?utm_source=google&utm_medium=shoppingengine&utm_campaign=googlebase).
 
-[![Jeep](fob-t.jpg)](fob.jpg)
+[![Jeep](./projects/coap-fob/fob-t.jpg)](./projects/coap-fob/fob.jpg)
 
 Software
 --------
