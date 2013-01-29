@@ -25,11 +25,11 @@ Guides and Documentation
  * [[BBMC|bbmc]]: building and using the bbmc utility to erase and reset the mc13224 with FTDI controllers. 
  * [[Linux 802.15.4 Driver|linux802154-serialdev]]: Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware.
  * [[Sniffing with Wireshark|wireshark]]: two ways to use wireshark with the mc13224v.
- * [[HOWTO setup a Contiki RPL network of econotags|./repos/contiki-mc1322x/cpu/mc1322x/doc/rpl-tutorial.md]]: set up your Contiki RPL 6LowPAN of econotags 
- * [[HOWTO REST/CoAP|./repos/contiki-mc1322x/cpu/mc1322x/doc/rest-tutorial.md]]: try out the Contiki COAP application layer 
- * [[Early revision MC13224v datasheet|./files/MC1322xRM-r0.pdf]]: contains documentation that isn't present in later revisions.
- * [[QuahogCon 2010 slides|./files/qc-2010.pdf]]: good overview of the MC1322x project and how to use the hardware.
- * [[Boston Security Meetup slides|./files/bsm-2010.pdf]]: another talk about the  MC1322x project.
+ * [[HOWTO setup a Contiki RPL network of econotags|rpl-tutorial]]: set up your Contiki RPL 6LowPAN of econotags 
+ * [[HOWTO REST/CoAP|rest-tutorial]]: try out the Contiki COAP application layer 
+ * [Early revision MC13224v datasheet](./files/MC1322xRM-r0.pdf): contains documentation that isn't present in later revisions.
+ * [QuahogCon 2010 slides](./files/qc-2010.pdf): good overview of the MC1322x project and how to use the hardware.
+ * [Boston Security Meetup slides](./files/bsm-2010.pdf): another talk about the  MC1322x project.
 
 Projects
 --------
