@@ -20,9 +20,9 @@ Guides and Documentation
  * [[Mac OSX setup guide|mac]]: setup the toolchain and openocd setup for Mac using Ports. 
  * [[Getting started with libmc1322x|libmc1322x]]: how to build test programs and your own code using libmc1322x.
  * [[Beekit with Econotags Quickstart|beekit]]: steps to take to use BeeKit with Econotags.
- * [[OpenOCD|openocd.md]]: OpenOCD with mc13224v walkthrough
+ * [[OpenOCD|openocd]]: OpenOCD with mc13224v walkthrough
  * [[Setting up Eclipse and the Econotag|eclipse]]: how to setup OpenOCD, GDB, and Eclipse to use with the Econotag.
- * [[BBMC|bbmc.md]]: building and using the bbmc utility to erase and reset the mc13224 with FTDI controllers. 
+ * [[BBMC|bbmc]]: building and using the bbmc utility to erase and reset the mc13224 with FTDI controllers. 
  * [[Linux 802.15.4 Driver|linux802154-serialdev]]: Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware.
  * [[Sniffing with Wireshark|wireshark]]: two ways to use wireshark with the mc13224v.
  * [[HOWTO setup a Contiki RPL network of econotags|./repos/contiki-mc1322x/cpu/mc1322x/doc/rpl-tutorial.md]]: set up your Contiki RPL 6LowPAN of econotags 
