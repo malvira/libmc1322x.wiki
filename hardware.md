@@ -38,7 +38,7 @@ Quicks links to each manufacturer's section
 ###[Econotag](http://www.redwirellc.com/store/node/1)
 
 [![](./files/econotag-r2-top-thumb.jpg)](./files/econotag-r2-top.jpg)
-![econotag bottom](./files/econotag-r2-bottom.jpg)
+[![](./files/econotag-r2-bottom-thumb.jpg)](./files/econotag-r2-bottom.jpg)
 
 ####MC13224 details: 
 
@@ -74,9 +74,9 @@ and JP16).
 ###Redbee Module
 _DISCONTINUED_
 
-![redbee top](./files/redbee-top.jpg)
-![redbee bot](./files/redbee-bot.jpg)
-![redbee angle](./files/redbee-bot-angle.jpg)
+[![](./files/redbee-top-thumb.jpg)](./files/redbee-top.jpg)
+[![](./files/redbee-bot-thumb.jpg)](./files/redbee-bot.jpg)
+[![](./files/redbee-bot-angle-thumb.jpg)](./files/redbee-bot-angle.jpg)
 
 ####MC13224 details:
 
@@ -105,7 +105,7 @@ _DISCONTINUED_
 
 ### Redbee DEV: buy now from [Redwire](http://redwirellc.com/store/index.php?route=product/product&product_id=52)
 
-[![](./files/dev.jpg)](./files/dev.jpg)
+[![](./files/dev-thumb.jpg)](./files/dev.jpg)
 
 #### Other features:
 
@@ -128,7 +128,7 @@ _DISCONTINUED_
 
 ### [QuahogCon 2010 Badge:](http://www.quahogcon.com)
 
-[![](./files/quahogcon-badge-r1.jpg)](./files/quahogcon-badge-r1.jpg)
+[![](./files/quahogcon-badge-r1-thumb.jpg)](./files/quahogcon-badge-r1.jpg)
 
 #### Important MC13224 details:
 
@@ -170,7 +170,7 @@ _DISCONTINUED_
 
 ### CEL Freestar PRO: buy now from [Digikey](http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=ZFSM-201-1-ND) or [Mouser](http://mouser.com/Search/Refine.aspx?Keyword=freestar+pro)
 
-[![](./files/FreeStar_Pro_Module.jpg)](./files/FreeStar_Pro_Module.jpg)
+[![](./files/FreeStar_Pro_Module-thumb.jpg)](./files/FreeStar_Pro_Module.jpg)
 
 #### Important MC13224 details:
 
@@ -218,7 +218,7 @@ you get:
 
 ### Freescale Sensor Reference Board: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
-[![](./files/freescale-SRB.jpg)](./files/freescale-SRB.jpg)
+[![](./files/freescale-SRB-thumb.jpg)](./files/freescale-SRB.jpg)
 
 #### Important MC13224 details:
 
@@ -254,7 +254,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 
 ### Freescale Network Coordinator Board: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
-[![](./files/freescale-nrb.jpg)](./files/freescale-nrb.jpg)
+[![](./files/freescale-nrb-thumb.jpg)](./files/freescale-nrb.jpg)
 
 #### Important MC13224 details:
 
@@ -291,7 +291,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 
 ### Freescale Low Power Node: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
-[![](./files/freescale-lpn.jpg)](./files/freescale-lpn.jpg)
+[![](./files/freescale-lpn-thumb.jpg)](./files/freescale-lpn.jpg)
 
 #### Important MC13224 details:
 
@@ -325,7 +325,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 
 ### Freescale USB stick: buy now from [Freescale](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_Dev_Kits&tab=Buy%20Now_Parametric_Tab&nodeId=0106B9837F7103&pspll=1&fromSearch=false)
 
-[![](./files/freescale-usb.jpg)](./files/freescale-usb.jpg)
+[![](./files/freescale-usb-thumb.jpg)](./files/freescale-usb.jpg)
 
 #### Important MC13224 details:
 
@@ -357,7 +357,7 @@ Manuals](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=1322x_De
 [Nivis](http://www.nivis.com/)
 ------------------------------
 
-### Nivis VersaNode: [![](./files/nivis.jpg)](./files/nivis.jpg)
+### Nivis VersaNode: [![](./files/nivis-thumb.jpg)](./files/nivis.jpg)
 
 #### Important MC13224 details:
 
