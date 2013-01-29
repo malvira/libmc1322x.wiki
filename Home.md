@@ -11,20 +11,20 @@ processor.
 Guides and Documentation
 ------------------------
 
- * [[MC13224 Hardware Guide|hardware.md]]: list of MC13224 hardware and development kits available from a variety of vendors.
+ * [[MC13224 Hardware Guide|hardware]]: list of MC13224 hardware and development kits available from a variety of vendors.
 
- * [[Linux and Windows Toolchain|toolchain.md]]: the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
+ * [[Linux and Windows Toolchain|toolchain]]: the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
 
  * [Mac OSX setup guide](https://gist.github.com/1854389): Building the toolchain from scratch for Mac OSX 
 
- * [[Mac OSX setup guide|mac.md]]: setup the toolchain and openocd setup for Mac using Ports. 
- * [[Getting started with libmc1322x|libmc1322x.md]]: how to build test programs and your own code using libmc1322x.
- * [[Beekit with Econotags Quickstart|beekit.md]]: steps to take to use BeeKit with Econotags.
+ * [[Mac OSX setup guide|mac]]: setup the toolchain and openocd setup for Mac using Ports. 
+ * [[Getting started with libmc1322x|libmc1322x]]: how to build test programs and your own code using libmc1322x.
+ * [[Beekit with Econotags Quickstart|beekit]]: steps to take to use BeeKit with Econotags.
  * [[OpenOCD|openocd.md]]: OpenOCD with mc13224v walkthrough
- * [[Setting up Eclipse and the Econotag|eclipse.md]]: how to setup OpenOCD, GDB, and Eclipse to use with the Econotag.
+ * [[Setting up Eclipse and the Econotag|eclipse]]: how to setup OpenOCD, GDB, and Eclipse to use with the Econotag.
  * [[BBMC|bbmc.md]]: building and using the bbmc utility to erase and reset the mc13224 with FTDI controllers. 
- * [[Linux 802.15.4 Driver|linux802154-serialdev.md]]: Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware.
- * [[Sniffing with Wireshark|wireshark.md]]: two ways to use wireshark with the mc13224v.
+ * [[Linux 802.15.4 Driver|linux802154-serialdev]]: Getting and Building the MC13224 Linux 802.15.4 Serial Driver Firmware.
+ * [[Sniffing with Wireshark|wireshark]]: two ways to use wireshark with the mc13224v.
  * [[HOWTO setup a Contiki RPL network of econotags|./repos/contiki-mc1322x/cpu/mc1322x/doc/rpl-tutorial.md]]: set up your Contiki RPL 6LowPAN of econotags 
  * [[HOWTO REST/CoAP|./repos/contiki-mc1322x/cpu/mc1322x/doc/rest-tutorial.md]]: try out the Contiki COAP application layer 
  * [[Early revision MC13224v datasheet|./files/MC1322xRM-r0.pdf]]: contains documentation that isn't present in later revisions.
