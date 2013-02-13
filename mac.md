@@ -10,14 +10,48 @@ At this time, development on a Mac is pretty raw. No IDE, no
 OpenEmbedded, no bitbake, just command line tools: the compiler and the
 bootloader communication tool.
 
+First Steps
+-----------
+
+-   Install [Xcode (gcc) from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
+
+-   Install [FTDI](http://www.ftdichip.com/Drivers/VCP.htm)'s [FT2232H VCP
+    driver](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_14.dmg).
+    When the FTDI device is plugged in, 2 new devices are available
+    (your exact device name may vary based on which USB port you are using):
+
+    ~~~~ {.literal-block}
+    /dev/tty.usbserial-000030FDA     # This is jtag device
+    /dev/tty.usbserial-000030FDB     # This is MC1322X's UART1
+    ~~~~
+
+-   Install the Device::SerialPort Perl module used by
+    `tools/mc1322x-load.pl`{.docutils .literal}:
+
+        sudo cpan Device::SerialPort
+
+### Getting the Toolchain: Homebrew ###
+
+You can get the most up-to-date and well-tested toolchain via [homebrew](http://mxcl.github.com/homebrew/):
+
+* Install [homebrew](http://mxcl.github.com/homebrew/) if you haven't already.
+* Make sure your homebrew installation is up-to-date: `brew update`
+* Add a tap to [darconeous/embedded](https://github.com/darconeous/homebrew-embedded): `brew tap darconeous/embedded`
+* Install libftdi: `brew install libftdi`
+* Install OpenOCD: `brew install openocd`
+* Install the Code Sourcery arm-2008q3 toolchain: `brew install arm-2008q3-gcc`
+
+<!--
+### Getting the Toolchain: MacPorts ###
+
+**NOT CURRENTLY RECOMMENDED**.
+
+If you are using MacPorts, you may be able to get away with the following
+instructions. They are, however, out of date.
+
 **At this time, none of the code that calls functions in ROM builds.**
 This is most likely a configuration error or I'm using the wrong code
 base. I'm still working this out.
-
-Installs
---------
-
--   Install Xcode (gcc) from the OS X install disc
 
 -   Install or make sure [MacPorts](http://www.macports.org/install.php)
     is up-to-date (as of 04/15/2010). Prior versions of MacPorts fetch
@@ -36,20 +70,7 @@ Installs
     $ sudo port install curl git openocd
     ~~~~
 
--   Install [FTDI](http://www.ftdichip.com/Drivers/VCP.htm) [FT2232H VCP
-    driver](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_14.dmg).
-    When the FTDI device is plugged in, 2 new devices are available
-    (your exact device name may vary):
-
-    ~~~~ {.literal-block}
-    /dev/tty.usbserial-000030FDA     # This is jtag device
-    /dev/tty.usbserial-000030FDB     # This is MC1322X's UART1
-    ~~~~
-
--   Install the Device::SerialPort Perl module used by
-    `tools/mc1322x-load.pl`{.docutils .literal}:
-
-        sudo cpan Device::SerialPort
+-->
 
 libmc1322x
 ----------
@@ -127,5 +148,4 @@ Open OCD
     Error: EmbeddedICE v7 handling might be broken
     Info : mc13224.cpu: hardware has 2 breakpoint/watchpoint units
     ~~~~
-
 
