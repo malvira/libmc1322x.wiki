@@ -17,8 +17,6 @@ Guides and Documentation
 
  * [[Linux and Windows Toolchain|toolchain]]: the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
 
- * [Manual OS X Toolchain Instructions](https://gist.github.com/1854389): Building the toolchain from scratch for Mac OSX (Not Recommended)
-
  * [[OS X setup guide|mac]]: Instructions to quickly setup a working toolchain and openocd on OS X using [homebrew](http://mxcl.github.com/homebrew/). 
  * [[Getting started with libmc1322x|libmc1322x]]: how to build test programs and your own code using libmc1322x.
  * [[Beekit with Econotags Quickstart|beekit]]: steps to take to use BeeKit with Econotags.
@@ -32,6 +30,8 @@ Guides and Documentation
  * [Early revision MC13224v datasheet](./wiki/files/MC1322xRM-r0.pdf): contains documentation that isn't present in later revisions.
  * [QuahogCon 2010 slides](./wiki/files/qc-2010.pdf): good overview of the MC1322x project and how to use the hardware.
  * [Boston Security Meetup slides](./wiki/files/bsm-2010.pdf): another talk about the  MC1322x project.
+ * [Manual OS X Toolchain Instructions](https://gist.github.com/1854389): Building the toolchain from scratch for Mac OSX (Not Recommended)
+
 
 Projects
 --------
