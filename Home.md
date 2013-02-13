@@ -17,9 +17,9 @@ Guides and Documentation
 
  * [[Linux and Windows Toolchain|toolchain]]: the preferred pre-built toolchain for Linux and Window from [Codesourcery](http://www.codesourcery.com)
 
- * [Mac OSX setup guide](https://gist.github.com/1854389): Building the toolchain from scratch for Mac OSX 
+ * [Manual OS X Toolchain Instructions](https://gist.github.com/1854389): Building the toolchain from scratch for Mac OSX (Not Recommended)
 
- * [[Mac OSX setup guide|mac]]: setup the toolchain and openocd setup for Mac using Ports. 
+ * [[OS X setup guide|mac]]: Instructions to quickly setup a working toolchain and openocd on OS X using [homebrew](http://mxcl.github.com/homebrew/). 
  * [[Getting started with libmc1322x|libmc1322x]]: how to build test programs and your own code using libmc1322x.
  * [[Beekit with Econotags Quickstart|beekit]]: steps to take to use BeeKit with Econotags.
  * [[OpenOCD|openocd]]: OpenOCD with mc13224v walkthrough
@@ -97,4 +97,3 @@ Links
  * [Californium](http://people.inf.ethz.ch/mkovatsc/californium.php): CoAP Java server
  * [Coapy](http://coapy.sourceforge.net/): CoAP stack in Python
  * [Kunen toolchain](http://www.kunen.org/uC/gnu_tool.html) Bare metal ARM toolchain
-
