@@ -38,7 +38,7 @@ You can get the most up-to-date and well-tested toolchain via [homebrew](http://
 * Make sure your homebrew installation is up-to-date: `brew update`
 * Add a tap to [darconeous/embedded](https://github.com/darconeous/homebrew-embedded): `brew tap darconeous/embedded`
 * Install libftdi: `brew install libftdi`
-* Install OpenOCD: `brew install openocd`
+* Install OpenOCD: `brew install open-ocd`
 * Install the Code Sourcery arm-2008q3 toolchain: `brew install arm-2008q3-gcc`
 
 <!--
