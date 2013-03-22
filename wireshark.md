@@ -25,7 +25,17 @@ econotag and then create a .pcap with the packets received.
 
 [rftestrx2pcap.py](http://git.devl.org/?p=malvira/libmc1322x.git;a=blob_plain;f=tools/rftestrx2pcap.py;hb=2ef20ef40dd9b339c71ef78fe0346bcf64d61e77)
 
-#### Usage
+### Install dependencies
+
+Needs [pyserial](https://pypi.python.org/pypi/pyserial)
+
+#### Debuntu
+    apt-get install python-serial
+
+#### PIP
+    pip install pyserial
+
+### Usage
 
     ./rftestrx2pcap.py tty chan [outfile]
 
@@ -33,7 +43,7 @@ rftestrx2pcap.py takes the tty/com port as the first argument and the
 802.15.4 channel as the second (from 11 through 26). The third
 argument is an optional output file.
 
-##### Linux
+#### Linux
 
 Dump packets to a file:
 
@@ -44,7 +54,7 @@ captures, you can pipe directly into wireshark with:
 
     $ ~/libmc1322x/tools/rftestrx2pcap.pl -t /dev/ttyUSB1 | wireshark -k -i -
 
-##### Windows
+#### Windows
 
 For windows you can use the optional third argument to output to a
 .pcap:
