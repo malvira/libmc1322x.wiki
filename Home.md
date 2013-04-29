@@ -31,7 +31,7 @@ Guides and Documentation
  * [QuahogCon 2010 slides](./wiki/files/qc-2010.pdf): good overview of the MC1322x project and how to use the hardware.
  * [Boston Security Meetup slides](./wiki/files/bsm-2010.pdf): another talk about the  MC1322x project.
  * [Manual OS X Toolchain Instructions](https://gist.github.com/1854389): Building the toolchain from scratch for Mac OSX (Not Recommended)
-
+ * [[libmc1322x Developers Guide]]: Code documentation and development.
 
 Projects
 --------
