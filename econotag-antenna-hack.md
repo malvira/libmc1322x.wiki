@@ -1,6 +1,8 @@
 Hacking an SMA connector onto an Econotag
 =========================================
 
+Warning this can cause permanent damage to your econotag
+
 Antenna Area
 ------------
 
@@ -21,8 +23,9 @@ Add SMA connector
 
 [![](./files/econotag-cut-front-thumb.jpg)](./files/econotag-cut-front.jpg)
 
-
 Add the SMA connector so that the center pin mates with the feed. Solder the center pin to the feed.</p>
+
+This one from Digikey should be fine: [CONSMA002-ND](http://www.digikey.com/product-search/en?x=0&y=0&lang=en&site=us&KeyWords=CONSMA002-ND)
 
 Solder the ground connection
 ----------------------------
