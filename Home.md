@@ -8,8 +8,6 @@ and
 [MC13226V](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13226V)
 processor.
 
-[Old Site](http://mc1322x.devl.org/index-old.html)
-
 Guides and Documentation
 ------------------------
 
