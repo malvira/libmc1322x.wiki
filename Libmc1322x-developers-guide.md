@@ -33,10 +33,35 @@ Neither option is particularly difficult. The largest RAM gains would probably c
 
 ### Upgrading to the latest GCC
 
-Experiments have shown that the newer versions of GCC might lead to 4 kB or so less ram on a full build of Contiki. New versions of GCC now use AAPCS ABI which is incompatible with the code in the ROM. The fixes are:
+####Compiler link
 
-* Re-implement the ROM calls (and not use them)
-* Wrap the rom calls in a stub that allows them to be used with the new GCC)
+https://sourcery.mentor.com/GNUToolchain/package11442/public/arm-none-eabi/arm-2013.05-23-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
 
+####From Tyler:
+
+```
+I think it works just fine.  Download the latest code sorcery compiler... turn off all the 'interworking'
+ stuff in the makefile (interworking is default now)... leave the '-mthumb' thingy (ROM calls are thumb I 
+guess)... and apply the 'Mar Fix' to start.S (to get into Thumb) and you are all set.
+
+I have only experimented on an econotag.  I wrote a program (a libmc1322x test program) to play with the 
+nvm_* routines.  I was able to detect/read/write/erase nvm.  I was able to get rftest-rx/tx to talk to one 
+another.  Also, I was able to compile the backpack code and get it to boot up on an econotag.  I just 
+haven't run anything on my own hardware.
+```
+
+####The "mar fix" to start.S:
+
+The jump to main in start.S needs to become:
+
+```
+        ldr ip, main_addr
+        bx ip
+
+main_addr:
+        .word main
+```
+
+Not sure if this code will still work on the old compiler (but I think it will).
 
 
