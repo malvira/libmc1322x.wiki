@@ -6,7 +6,7 @@ Getting Started
 
 Clone linux802154-serialdev.git:
 
-    $ git clone git://git.devl.org/git/malvira/linux802154-serialdev.git
+    $ git clone https://github.com/malvira/linux802154-serialdev
 
 `cd` into the clone and run `make`
 
