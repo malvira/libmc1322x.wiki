@@ -64,4 +64,11 @@ main_addr:
 
 Not sure if this code will still work on the old compiler (but I think it will).
 
+There are various places where there are unused variables (e.g. i2c and maca). These need:
 
+    __attribute__((unused))
+
+Then pwm.c has an error with the assembly unless the following is used:
+    
+    -fno-strict-volatile-bitfields
+    
