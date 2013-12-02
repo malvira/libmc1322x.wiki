@@ -38,7 +38,7 @@ your `PATH`
 
 Download the .bin installer:
 
-    $ wget http://www.codesourcery.com/sgpp/lite/arm/portal/package3688/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi.bin
+    $ wget https://sourcery.mentor.com/sgpp/lite/arm/portal/package3686/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
 
 then:
 
