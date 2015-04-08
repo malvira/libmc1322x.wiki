@@ -10,7 +10,7 @@ Getting Started
 
 First clone libmc1322x.git:
 
-    $ git clone git://git.devl.org/git/malvira/libmc1322x.git
+    $ git clone https://github.com/malvira/libmc1322x.git
 
 You need to have sane build environment for the mc13224. If you do not,
 then get it
