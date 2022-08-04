@@ -26,8 +26,8 @@ information about how to do that.
 if you have an Redbee Econotag or usbstick, you can run openocd without
 a configuration file like this:
 
-    $ openocd -f board/redbee-econotag.cfg
-    $ openocd -f board/redbee-usb.cfg
+    $ openocd -f interface/ftdi/redbee-econotag.cfg -f board/redbee.cfg
+    $ openocd -f interface/ftdi/redbee-usb.cfg -f board/redbee.cfg
 
 When OpenOCD runs successfully you should get something like:
 
